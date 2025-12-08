@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Experience – William Hunt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Research and professional experience of William Hunt." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header class="site-header">
+      <div class="brand">
+        <div class="avatar">WH</div>
+        <div class="brand-text">
+          <div class="brand-name">William Hunt</div>
+          <div class="brand-tagline">PhD Computer Science · University of Southampton</div>
+        </div>
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="experience.html">Experience</a>
+        <div class="nav-item has-dropdown">
+          <a href="personal.html" class="dropdown-toggle">Personal</a>
+          <div class="dropdown">
+            <a href="personal.html#interests">Overview</a>
+            <a href="personal.html#reading">Reading</a>
+            <a href="personal.html#tech-hobbies">Tech & Hobbies</a>
+            <a href="personal.html#climbing">Climbing & Outdoors</a>
+            <a href="personal.html#music">Music & Creative</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section">
+        <h1 class="page-title">Experience</h1>
+        <p class="page-subtitle">
+          A mix of research, software development, teaching and leadership.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Research experience</div>
+          </div>
+          <ul class="list-clean">
+            <li>
+              <div class="item-title">Research Assistant in Human–Machine Teaming · UKRI TAS Hub</div>
+              <div class="item-meta">Oct 2021 – Sept 2022</div>
+              <p class="item-meta">
+                Lead developer of HARIS, a human-centred multi-agent simulator used for human factors research
+                into human–machine teaming. Collaborated with internal and external partners across multiple
+                projects and publications, and gained hands-on experience with the research and publication
+                process. :contentReference[oaicite:16]{index=16}
+              </p>
+            </li>
+            <li>
+              <div class="item-title">Fourth-year Group Design Project · Machine-learning-based anomaly detection</div>
+              <div class="item-meta">
+                Technical lead for a project developing ML-based anomaly detection on the CAN bus of automotive
+                vehicles, targeting low-power System-on-Chip integration. :contentReference[oaicite:17]{index=17}
+              </div>
+            </li>
+            <li>
+              <div class="item-title">Third-year Individual Project · University Timetabling Problem</div>
+              <div class="item-meta">
+                Developed a human-evaluated heuristic solution for university timetabling, using user ratings
+                rather than traditional objective metrics to navigate the complexity of the problem. :contentReference[oaicite:18]{index=18}
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Industry & teaching</div>
+          </div>
+          <ul class="list-clean">
+            <li>
+              <div class="item-title">Software Intern · AWE (Atomic Weapons Establishment)</div>
+              <div class="item-meta">Aug 2020 – Sept 2020</div>
+              <p class="item-meta">
+                Improved existing image analysis software to increase accuracy and generality, working largely
+                autonomously with weekly progress meetings and consistently delivering results on time. :contentReference[oaicite:19]{index=19}
+              </p>
+            </li>
+            <li>
+              <div class="item-title">Programming Lab Demonstrator · University of Southampton</div>
+              <div class="item-meta">2021</div>
+              <p class="item-meta">
+                Led help sessions for first-year programming students, including tailored support for those who
+                were struggling. Ran lab sessions, answered questions and helped build students’ confidence with
+                core programming concepts. :contentReference[oaicite:20]{index=20}
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Leadership & volunteering</div>
+          </div>
+          <ul class="list-clean">
+            <li>
+              <div class="item-title">1st Otley Scout Group · Young Leader & volunteer</div>
+              <div class="item-meta">2013 – 2017</div>
+              <p class="item-meta">
+                Organised meetings and activities to meet badge requirements, gained experience in problem solving
+                and taking responsibility for groups of ~20 children, and completed safeguarding and first-aid
+                training. :contentReference[oaicite:21]{index=21}
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      © <span id="year"></span> William Hunt. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("nav");
+      nav.classList.toggle("open");
+    }
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
