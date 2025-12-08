@@ -2,487 +2,153 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Your Name – Personal Website</title>
+  <title>William Hunt – PhD Computer Science</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Personal site and portfolio of Your Name." />
-  <style>
-    :root {
-      --bg: #0f172a;
-      --bg-alt: #020617;
-      --card: #020617;
-      --accent: #38bdf8;
-      --accent-soft: rgba(56, 189, 248, 0.1);
-      --text: #e5e7eb;
-      --muted: #9ca3af;
-      --border: #1f2937;
-      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
-        "Segoe UI", sans-serif;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: var(--font-sans);
-      background: radial-gradient(circle at top, #1e293b 0, #020617 50%, #000 100%);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .page {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 32px 20px 64px;
-    }
-
-    header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 40px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .avatar {
-      width: 56px;
-      height: 56px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, var(--accent), #a855f7);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      font-size: 1.2rem;
-      color: #0b1220;
-      box-shadow: 0 0 0 2px #020617, 0 16px 40px rgba(15, 23, 42, 0.8);
-    }
-
-    .name-role {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .name {
-      font-size: 1.25rem;
-      font-weight: 600;
-    }
-
-    .role {
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    nav {
-      display: flex;
-      gap: 16px;
-      font-size: 0.9rem;
-    }
-
-    nav a {
-      color: var(--muted);
-      padding-bottom: 2px;
-      border-bottom: 1px solid transparent;
-    }
-
-    nav a:hover {
-      color: var(--accent);
-      border-bottom-color: var(--accent-soft);
-      text-decoration: none;
-    }
-
-    main {
-      display: grid;
-      grid-template-columns: minmax(0, 3fr) minmax(0, 2.5fr);
-      gap: 24px;
-    }
-
-    @media (max-width: 800px) {
-      main {
-        grid-template-columns: minmax(0, 1fr);
-      }
-
-      header {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-
-      nav {
-        width: 100%;
-        justify-content: flex-start;
-        flex-wrap: wrap;
-      }
-    }
-
-    section {
-      margin-bottom: 28px;
-    }
-
-    .card {
-      background: radial-gradient(circle at top left, #0b1120 0, var(--card) 55%);
-      border-radius: 18px;
-      border: 1px solid var(--border);
-      padding: 18px 18px 16px;
-      box-shadow: 0 18px 45px rgba(15, 23, 42, 0.9);
-    }
-
-    .card + .card {
-      margin-top: 12px;
-    }
-
-    .card-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 10px;
-    }
-
-    .card-title {
-      font-size: 0.95rem;
-      font-weight: 600;
-      letter-spacing: 0.07em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    .pill {
-      font-size: 0.7rem;
-      padding: 2px 8px;
-      border-radius: 999px;
-      border: 1px solid var(--accent-soft);
-      background-color: rgba(15, 23, 42, 0.8);
-      color: var(--accent);
-    }
-
-    .hero-title {
-      font-size: 1.75rem;
-      font-weight: 600;
-      margin-bottom: 10px;
-    }
-
-    .hero-highlight {
-      color: var(--accent);
-    }
-
-    .hero-body {
-      font-size: 0.95rem;
-      color: #cbd5e1;
-      margin-bottom: 16px;
-    }
-
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-
-    .badge {
-      padding: 2px 10px;
-      border-radius: 999px;
-      background-color: rgba(15, 23, 42, 0.9);
-      border: 1px solid rgba(148, 163, 184, 0.4);
-    }
-
-    .btn-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 14px;
-    }
-
-    .btn {
-      border-radius: 999px;
-      padding: 8px 14px;
-      font-size: 0.85rem;
-      border: 1px solid transparent;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: none;
-      color: inherit;
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), #a855f7);
-      color: #0b1220;
-      font-weight: 500;
-      box-shadow: 0 18px 35px rgba(59, 130, 246, 0.45);
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 22px 50px rgba(59, 130, 246, 0.6);
-    }
-
-    .btn-ghost {
-      border-color: var(--border);
-      background-color: rgba(15, 23, 42, 0.85);
-      color: var(--muted);
-    }
-
-    .btn-ghost:hover {
-      border-color: var(--accent-soft);
-      color: var(--accent);
-    }
-
-    .btn .icon {
-      font-size: 1rem;
-      line-height: 1;
-    }
-
-    ul.clean {
-      list-style: none;
-      padding-left: 0;
-      display: grid;
-      gap: 10px;
-      font-size: 0.9rem;
-      color: #cbd5e1;
-    }
-
-    .item-title {
-      font-weight: 500;
-      color: var(--text);
-    }
-
-    .item-meta {
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-
-    .chip-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 6px;
-    }
-
-    .chip {
-      font-size: 0.75rem;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background-color: rgba(15, 23, 42, 0.9);
-      border: 1px solid rgba(148, 163, 184, 0.4);
-      color: var(--muted);
-    }
-
-    .contact-list {
-      list-style: none;
-      padding-left: 0;
-      font-size: 0.9rem;
-      display: grid;
-      gap: 6px;
-    }
-
-    .contact-label {
-      color: var(--muted);
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-    }
-
-    footer {
-      margin-top: 36px;
-      font-size: 0.75rem;
-      color: var(--muted);
-      text-align: center;
-    }
-  </style>
+  <meta name="description" content="Personal site of William Hunt, PhD Computer Science student specialising in multi-agent AI and swarm robotics." />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="page">
-    <header>
+  <div class="wrapper">
+    <header class="site-header">
       <div class="brand">
-        <div class="avatar">YN</div>
-        <div class="name-role">
-          <div class="name">Your Name</div>
-          <div class="role">Your Title / Role</div>
+        <div class="avatar">WH</div>
+        <div class="brand-text">
+          <div class="brand-name">William Hunt</div>
+          <div class="brand-tagline">PhD Computer Science · University of Southampton</div>
         </div>
       </div>
-      <nav>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="experience.html">Experience</a>
+        <div class="nav-item has-dropdown">
+          <a href="personal.html" class="dropdown-toggle">Personal</a>
+          <div class="dropdown">
+            <a href="personal.html#interests">Overview</a>
+            <a href="personal.html#reading">Reading</a>
+            <a href="personal.html#tech-hobbies">Tech & Hobbies</a>
+            <a href="personal.html#climbing">Climbing & Outdoors</a>
+            <a href="personal.html#music">Music & Creative</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
       </nav>
     </header>
 
     <main>
-      <div>
-        <!-- HERO -->
-        <section id="about">
-          <div class="card">
-            <div class="card-header">
-              <div class="card-title">Profile</div>
-              <span class="pill">Open to opportunities</span>
-            </div>
-            <div class="hero-title">
-              Hi, I’m <span class="hero-highlight">Your Name</span>.
-            </div>
-            <p class="hero-body">
-              Short 2–3 line summary about who you are, what you do, and what
-              you’re interested in. Keep it specific and outcome-focused:
-              technologies you use, problems you like solving, and the kind of
-              work you enjoy.
-            </p>
-            <div class="hero-meta">
-              <span class="badge">Location · Remote / On-site</span>
-              <span class="badge">Your main skills here</span>
-            </div>
-            <div class="btn-row">
-              <a class="btn btn-primary" href="#contact">
-                <span class="icon">✉️</span>
-                <span>Contact me</span>
-              </a>
-              <a class="btn btn-ghost" href="https://github.com/YOURUSERNAME" target="_blank" rel="noopener">
-                <span class="icon">💻</span>
-                <span>GitHub</span>
-              </a>
-              <a class="btn btn-ghost" href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">
-                <span class="icon">🔗</span>
-                <span>LinkedIn</span>
-              </a>
-            </div>
+      <section class="section">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Profile</div>
+            <span class="pill">Human–swarm teaming · Multi-agent AI</span>
           </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section id="projects">
-          <div class="card">
-            <div class="card-header">
-              <div class="card-title">Selected Projects</div>
-            </div>
-            <ul class="clean">
-              <li>
-                <div class="item-title">Project One</div>
-                <div class="item-meta">
-                  Short one-line description of what it is, and what impact it had.
-                </div>
-                <div class="chip-row">
-                  <span class="chip">Tech 1</span>
-                  <span class="chip">Tech 2</span>
-                  <a class="chip" href="https://github.com/YOURUSERNAME/REPO" target="_blank" rel="noopener">
-                    View on GitHub
-                  </a>
-                </div>
-              </li>
-              <li>
-                <div class="item-title">Project Two</div>
-                <div class="item-meta">
-                  Another project with a concise outcome-focused description.
-                </div>
-                <div class="chip-row">
-                  <span class="chip">Tech 3</span>
-                  <span class="chip">Tech 4</span>
-                  <a class="chip" href="#" target="_blank" rel="noopener">Live demo</a>
-                </div>
-              </li>
-              <!-- Add more projects as needed -->
-            </ul>
+          <div class="hero-heading">
+            Hi, I’m <span class="hero-highlight">William Hunt</span>.
           </div>
-        </section>
-      </div>
+          <p class="hero-body">
+            I’m a PhD Computer Science student at the University of Southampton in the iPhD MINDS CDT, working on
+            human–swarm teaming and multi-agent AI for nano-electronic devices and systems. My current work focuses on
+            how humans can effectively collaborate with autonomous swarms to solve complex, real-world problems. :contentReference[oaicite:0]{index=0}
+          </p>
+          <div class="meta-row">
+            <span class="badge">Human–swarm interaction</span>
+            <span class="badge">Multi-agent systems</span>
+            <span class="badge">Simulation & evaluation</span>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="contact.html">
+              <span class="icon">✉️</span>
+              <span>Get in touch</span>
+            </a>
+            <a class="btn btn-ghost" href="research.html">
+              <span class="icon">📚</span>
+              <span>View research</span>
+            </a>
+            <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=5HQ0KaMAAAAJ&hl=en" target="_blank" rel="noopener">
+              <span class="icon">🔎</span>
+              <span>Google Scholar</span>
+            </a>
+          </div>
+        </div>
+      </section>
 
-      <div>
-        <!-- EXPERIENCE -->
-        <section id="experience">
+      <section class="section two-column">
+        <div>
           <div class="card">
             <div class="card-header">
-              <div class="card-title">Experience</div>
+              <div class="card-title">Research Snapshot</div>
             </div>
-            <ul class="clean">
+            <ul class="list-clean">
               <li>
-                <div class="item-title">Job Title · Company</div>
-                <div class="item-meta">2022 – Present · Location</div>
+                <div class="item-title">Human–swarm teaming & trust</div>
                 <div class="item-meta">
-                  One or two lines on what you did and the value you delivered.
+                  Work on simulation, visualisation and interaction mechanisms that help operators understand,
+                  trust and manage swarms of agents.
                 </div>
               </li>
               <li>
-                <div class="item-title">Previous Role · Company</div>
-                <div class="item-meta">2020 – 2022 · Location</div>
+                <div class="item-title">Multi-agent simulation tooling</div>
                 <div class="item-meta">
-                  Highlight notable outcomes, responsibilities, or tech used.
+                  Lead developer of a human-centred multi-agent simulator (HARIS) used in human factors
+                  research for human–machine teaming. :contentReference[oaicite:1]{index=1}
+                </div>
+              </li>
+              <li>
+                <div class="item-title">Human-in-the-loop evaluation</div>
+                <div class="item-meta">
+                  Interest in how experimental design, visualisation quality and task demands affect
+                  performance in human–swarm systems. :contentReference[oaicite:2]{index=2}
                 </div>
               </li>
             </ul>
           </div>
-        </section>
+        </div>
 
-        <!-- SKILLS -->
-        <section>
+        <div>
           <div class="card">
             <div class="card-header">
-              <div class="card-title">Skills</div>
+              <div class="card-title">Highlights</div>
             </div>
-            <div class="chip-row">
-              <span class="chip">Language / Framework 1</span>
-              <span class="chip">Language / Framework 2</span>
-              <span class="chip">Tool 1</span>
-              <span class="chip">Tool 2</span>
-              <span class="chip">DevOps / Cloud</span>
-              <span class="chip">Testing / CI</span>
-            </div>
-          </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section id="contact">
-          <div class="card">
-            <div class="card-header">
-              <div class="card-title">Contact</div>
-            </div>
-            <ul class="contact-list">
+            <ul class="list-clean">
               <li>
-                <div class="contact-label">Email</div>
-                <a href="mailto:you@example.com">you@example.com</a>
+                <div class="item-title">Best Demo – AAMAS 2023</div>
+                <div class="item-meta">
+                  Co-authored “Demonstrating Performance Benefits of Human–Swarm Teaming”, awarded best demo
+                  at AAMAS 2023. :contentReference[oaicite:3]{index=3}
+                </div>
               </li>
               <li>
-                <div class="contact-label">GitHub</div>
-                <a href="https://github.com/YOURUSERNAME" target="_blank" rel="noopener">
-                  github.com/YOURUSERNAME
-                </a>
+                <div class="item-title">Industry & teaching experience</div>
+                <div class="item-meta">
+                  Experience as a software intern at AWE, and as a programming lab demonstrator supporting
+                  first-year Computer Science students. :contentReference[oaicite:4]{index=4}
+                </div>
               </li>
               <li>
-                <div class="contact-label">LinkedIn</div>
-                <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">
-                  linkedin.com/in/YOUR-LINKEDIN
-                </a>
+                <div class="item-title">MEng Computer Science</div>
+                <div class="item-meta">
+                  Integrated MEng from the University of Southampton, with a focus on cyber-physical systems,
+                  evolutionary systems and AI. :contentReference[oaicite:5]{index=5}
+                </div>
               </li>
-              <!-- Optional: other links -->
             </ul>
           </div>
-        </section>
-      </div>
+        </div>
+      </section>
     </main>
 
-    <footer>
-      © <span id="year"></span> Your Name. All rights reserved.
+    <footer class="site-footer">
+      © <span id="year"></span> William Hunt. All rights reserved.
     </footer>
   </div>
 
   <script>
+    function toggleMenu() {
+      const nav = document.getElementById("nav");
+      nav.classList.toggle("open");
+    }
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
