@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About – William Hunt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="About William Hunt – background, education and research interests." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header class="site-header">
+      <div class="brand">
+        <div class="avatar">WH</div>
+        <div class="brand-text">
+          <div class="brand-name">William Hunt</div>
+          <div class="brand-tagline">PhD Computer Science · University of Southampton</div>
+        </div>
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="experience.html">Experience</a>
+        <div class="nav-item has-dropdown">
+          <a href="personal.html" class="dropdown-toggle">Personal</a>
+          <div class="dropdown">
+            <a href="personal.html#interests">Overview</a>
+            <a href="personal.html#reading">Reading</a>
+            <a href="personal.html#tech-hobbies">Tech & Hobbies</a>
+            <a href="personal.html#climbing">Climbing & Outdoors</a>
+            <a href="personal.html#music">Music & Creative</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section">
+        <h1 class="page-title">About</h1>
+        <p class="page-subtitle">
+          A slightly more relaxed overview of who I am and what I’m interested in.
+        </p>
+      </section>
+
+      <section class="section two-column">
+        <div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Background</div>
+            </div>
+            <p class="hero-body">
+              I’m a PhD student in Computer Science at the University of Southampton, as part of the iPhD MINDS
+              Centre for Doctoral Training (Machine Intelligence for Nano-Electronic Devices and Systems). I specialise
+              in multi-agent AI and swarm robotics, with a particular focus on how humans and autonomous systems can
+              work together effectively. :contentReference[oaicite:6]{index=6}
+            </p>
+            <p class="hero-body">
+              My research spans human–swarm interaction, human-centred simulation tools, and the design of experiments
+              that probe how visualisation quality, task density and system behaviour shape human performance.
+              I enjoy building the tooling as much as running the studies: from multi-agent simulators to visual
+              interfaces and analysis pipelines. :contentReference[oaicite:7]{index=7}
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Current interests</div>
+            </div>
+            <ul class="list-clean">
+              <li>
+                <div class="item-title">Human–AI teaming</div>
+                <div class="item-meta">
+                  Understanding how humans form trust, situational awareness and mental models of complex autonomous
+                  systems.
+                </div>
+              </li>
+              <li>
+                <div class="item-title">Multi-agent systems & swarms</div>
+                <div class="item-meta">
+                  Control and coordination of large numbers of relatively simple agents, and how to present their
+                  behaviour in a meaningful way to operators.
+                </div>
+              </li>
+              <li>
+                <div class="item-title">Evaluation & visualisation</div>
+                <div class="item-meta">
+                  Designing visualisations and simulation environments that support decision making rather than getting
+                  in the way.
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Education</div>
+            </div>
+            <ul class="list-clean">
+              <li>
+                <div class="item-title">PhD Computer Science · University of Southampton</div>
+                <div class="item-meta">
+                  iPhD MINDS CDT · Focus on machine intelligence for nano-electronic devices and systems, with emphasis
+                  on human–swarm teaming and multi-agent AI. :contentReference[oaicite:8]{index=8}
+                </div>
+              </li>
+              <li>
+                <div class="item-title">MEng Computer Science · University of Southampton (2021)</div>
+                <div class="item-meta">
+                  Integrated four-year degree (Bachelors + Masters). Focus areas included cyber-physical systems,
+                  evolutionary systems and artificial intelligence. :contentReference[oaicite:9]{index=9}
+                </div>
+              </li>
+              <li>
+                <div class="item-title">A Levels · Farlingaye High School</div>
+                <div class="item-meta">
+                  Mathematics (A*), Further Mathematics (B), Physics (A), Computer Science (B). :contentReference[oaicite:10]{index=10}
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Skills (selected)</div>
+            </div>
+            <div class="chip-row">
+              <span class="chip">Python</span>
+              <span class="chip">Java</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">HTML &amp; CSS</span>
+              <span class="chip">Simulation & tooling</span>
+              <span class="chip">Human factors experiments</span>
+              <span class="chip">Video demo creation</span>
+              <span class="chip">Git &amp; collaborative dev</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      © <span id="year"></span> William Hunt. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("nav");
+      nav.classList.toggle("open");
+    }
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
