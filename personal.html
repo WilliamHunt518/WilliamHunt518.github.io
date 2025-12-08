@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Personal – William Hunt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Personal interests and hobbies of William Hunt." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header class="site-header">
+      <div class="brand">
+        <div class="avatar">WH</div>
+        <div class="brand-text">
+          <div class="brand-name">William Hunt</div>
+          <div class="brand-tagline">PhD Computer Science · University of Southampton</div>
+        </div>
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="experience.html">Experience</a>
+        <div class="nav-item has-dropdown">
+          <a href="personal.html" class="dropdown-toggle">Personal</a>
+          <div class="dropdown">
+            <a href="#interests">Overview</a>
+            <a href="#reading">Reading</a>
+            <a href="#tech-hobbies">Tech & Hobbies</a>
+            <a href="#climbing">Climbing & Outdoors</a>
+            <a href="#music">Music & Creative</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section">
+        <h1 class="page-title">Personal</h1>
+        <p class="page-subtitle">
+          A few things I enjoy when I’m not thinking about swarms and simulations.
+        </p>
+      </section>
+
+      <section class="section" id="interests">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Overview</div>
+          </div>
+          <p class="hero-body">
+            Outside of research, I have a fairly eclectic set of interests – from books and puzzles to climbing,
+            music and stage tech. I generally like activities that involve problem solving, learning and a bit of
+            creativity. :contentReference[oaicite:22]{index=22}
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="reading">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Reading</div>
+          </div>
+          <p class="hero-body">
+            I’m a prolific reader, mainly of popular non-fiction, but I also enjoy dipping into sci-fi and fantasy
+            now and then. I tend to gravitate towards books that explain how things work – whether that’s technology,
+            people or systems. :contentReference[oaicite:23]{index=23}
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="tech-hobbies">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Tech & hobbies</div>
+          </div>
+          <ul class="list-clean">
+            <li>
+              <div class="item-title">Programming for fun</div>
+              <div class="item-meta">
+                I enjoy experimenting with AI methods, machine learning and large-scale data in personal projects. :contentReference[oaicite:24]{index=24}
+              </div>
+            </li>
+            <li>
+              <div class="item-title">PC building & hardware</div>
+              <div class="item-meta">
+                I’ve built my own gaming PC and enjoy hardware tinkering, diagnostics and squeezing a bit more
+                performance out of systems. :contentReference[oaicite:25]{index=25}
+              </div>
+            </li>
+            <li>
+              <div class="item-title">Puzzles</div>
+              <div class="item-meta">
+                I like timed puzzle solving, such as the Rubik’s cube, as a way to combine pattern recognition and
+                a bit of competition with myself. :contentReference[oaicite:26]{index=26}
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="climbing">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Climbing & outdoors</div>
+          </div>
+          <p class="hero-body">
+            I’m a novice but enthusiastic outdoor rock climber. I enjoy the combination of physical challenge,
+            focus and problem solving that climbing demands, plus the excuse to spend time outside. :contentReference[oaicite:27]{index=27}
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="music">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Music & creative work</div>
+          </div>
+          <p class="hero-body">
+            I play drums (Grade 4) and have some basic piano experience. I also enjoy technical work for stage
+            productions – particularly lighting and sound – and occasionally acting. I’ve used my video editing
+            skills to create demo videos, including graphics and effects, for research submissions and other
+            projects. :contentReference[oaicite:28]{index=28}
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      © <span id="year"></span> William Hunt. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("nav");
+      nav.classList.toggle("open");
+    }
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
