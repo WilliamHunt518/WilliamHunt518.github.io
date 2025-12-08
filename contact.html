@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact – William Hunt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Contact details for William Hunt." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <header class="site-header">
+      <div class="brand">
+        <div class="avatar">WH</div>
+        <div class="brand-text">
+          <div class="brand-name">William Hunt</div>
+          <div class="brand-tagline">PhD Computer Science · University of Southampton</div>
+        </div>
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="experience.html">Experience</a>
+        <div class="nav-item has-dropdown">
+          <a href="personal.html" class="dropdown-toggle">Personal</a>
+          <div class="dropdown">
+            <a href="personal.html#interests">Overview</a>
+            <a href="personal.html#reading">Reading</a>
+            <a href="personal.html#tech-hobbies">Tech & Hobbies</a>
+            <a href="personal.html#climbing">Climbing & Outdoors</a>
+            <a href="personal.html#music">Music & Creative</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section">
+        <h1 class="page-title">Contact</h1>
+        <p class="page-subtitle">
+          The best way to reach me is by email.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">Details</div>
+          </div>
+          <ul class="contact-list">
+            <li>
+              <div class="contact-label">Email</div>
+              <a href="mailto:w.hunt@soton.ac.uk">w.hunt@soton.ac.uk</a>
+            </li>
+            <!-- If you want to show a phone number publicly, uncomment this block.
+            <li>
+              <div class="contact-label">Phone</div>
+              <span>+44 7XXX XXXXXX</span>
+            </li>
+            -->
+            <li>
+              <div class="contact-label">Google Scholar</div>
+              <a href="https://scholar.google.com/citations?user=5HQ0KaMAAAAJ&hl=en" target="_blank" rel="noopener">
+                scholar.google.com/citations?user=5HQ0KaMAAAAJ
+              </a>
+            </li>
+            <li>
+              <div class="contact-label">GitHub</div>
+              <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noopener">
+                github.com/YOUR-GITHUB-USERNAME
+              </a>
+            </li>
+            <li>
+              <div class="contact-label">LinkedIn</div>
+              <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">
+                linkedin.com/in/YOUR-LINKEDIN
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      © <span id="year"></span> William Hunt. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("nav");
+      nav.classList.toggle("open");
+    }
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
