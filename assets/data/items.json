@@ -1,0 +1,32 @@
+[
+  {
+    "title": "A survey of language-based communication in robotics",
+    "meta": "A well-cited survey paper exploring the emerging use of language in multi-human mutli-robot systems",
+    "href": "research.html#paper-survey-language-robotics",
+    "image": "assets/img/pubs/paper-survey-language-robotics.png"
+  },
+  {
+    "title": "Demonstrating performance benefits of human-swarm teaming",
+    "meta": "Winner of Best Demo Award at AAMAS 2023",
+    "href": "research.html#paper-aamas-demo",
+    "image": "assets/img/pubs/paper-aamas-demo.png"
+  },
+  {
+    "title": "Conversational language models for human-in-the-loop multi-robot coordination",
+    "meta": "A demo at AAMAS 2024 showcasing the use of large language models to facilitate human-robot interaction",
+    "href": "research.html#paper-conversational-hil",
+    "image": "assets/img/pubs/paper-conversational-hil.png"
+  },
+  {
+    "title": "Predictive formal modelling at runtime in human-swarm interaction",
+    "meta": "A paper integrating a formal model of a swarm to provide grounded predictions to the operator.",
+    "href": "research.html#paper-predictive-formal-modelling-demo",
+    "image": "assets/img/pubs//paper-user-study-predictive-modelling.png"
+  },
+  {
+    "title": "The effect of data visualisation quality and task density on human-swarm interaction",
+    "meta": "A study where operators could request high-quality data by ordering a drone to revisit a POI",
+    "href": "research.html#paper-visualisation-quality",
+    "image": "assets/img/pubs/paper-visualisation-quality.png"
+  }
+]

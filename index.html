@@ -1,155 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>William Hunt – PhD Computer Science</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Personal site of William Hunt, PhD Computer Science student specialising in multi-agent AI and swarm robotics." />
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>William Hunt · Home</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/main.js"></script>
 </head>
-<body>
-  <div class="wrapper">
-    <header class="site-header">
-      <div class="brand">
-        <div class="avatar">WH</div>
-        <div class="brand-text">
-          <div class="brand-name">William Hunt</div>
-          <div class="brand-tagline">PhD Computer Science · University of Southampton</div>
-        </div>
-      </div>
-      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
-      <nav class="nav" id="nav">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="research.html">Research</a>
-        <a href="experience.html">Experience</a>
-        <div class="nav-item has-dropdown">
-          <a href="personal.html" class="dropdown-toggle">Personal</a>
-          <div class="dropdown">
-            <a href="personal.html#interests">Overview</a>
-            <a href="personal.html#reading">Reading</a>
-            <a href="personal.html#tech-hobbies">Tech & Hobbies</a>
-            <a href="personal.html#climbing">Climbing & Outdoors</a>
-            <a href="personal.html#music">Music & Creative</a>
-          </div>
-        </div>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </header>
 
-    <main>
-      <section class="section">
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">Profile</div>
-            <span class="pill">Human–swarm teaming · Multi-agent AI</span>
-          </div>
-          <div class="hero-heading">
-            Hi, I’m <span class="hero-highlight">William Hunt</span>.
-          </div>
-          <p class="hero-body">
-            I’m a PhD Computer Science student at the University of Southampton in the iPhD MINDS CDT, working on
-            human–swarm teaming and multi-agent AI for nano-electronic devices and systems. My current work focuses on
-            how humans can effectively collaborate with autonomous swarms to solve complex, real-world problems. :contentReference[oaicite:0]{index=0}
-          </p>
-          <div class="meta-row">
-            <span class="badge">Human–swarm interaction</span>
-            <span class="badge">Multi-agent systems</span>
-            <span class="badge">Simulation & evaluation</span>
-          </div>
-          <div class="btn-row">
-            <a class="btn btn-primary" href="contact.html">
-              <span class="icon">✉️</span>
-              <span>Get in touch</span>
-            </a>
-            <a class="btn btn-ghost" href="research.html">
-              <span class="icon">📚</span>
-              <span>View research</span>
-            </a>
-            <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=5HQ0KaMAAAAJ&hl=en" target="_blank" rel="noopener">
-              <span class="icon">🔎</span>
-              <span>Google Scholar</span>
-            </a>
-          </div>
-        </div>
-      </section>
+<body data-page="home">
+<div id="headerMount"></div>
 
-      <section class="section two-column">
-        <div>
-          <div class="card">
-            <div class="card-header">
-              <div class="card-title">Research Snapshot</div>
+<!-- Full-width banner (like the template) -->
+<section class="banner" style="--banner-image: url('assets/img/LinkedInBanner1.png');">
+
+</section>
+
+<main class="page">
+    <div class="center">
+        <!-- Optional: small intro line under banner -->
+        <p style="color: var(--muted); max-width: 70ch; margin: 0 0 18px;">
+            I research human–swarm teaming and multi‑agent AI, focusing on coordination
+            under uncertainty, interactive autonomy, trust & workload measurement, language‑
+            based human–robot interaction, and mission‑critical applications.
+        </p>
+
+        <section>
+            <div id="gallery" class="gallery gallery-2" aria-label="Papers gallery"></div>
+
+            <div class="loadmore">
+                <button id="loadMoreBtn" class="btn btn-ghost" type="button">Load more</button>
             </div>
-            <ul class="list-clean">
-              <li>
-                <div class="item-title">Human–swarm teaming & trust</div>
-                <div class="item-meta">
-                  Work on simulation, visualisation and interaction mechanisms that help operators understand,
-                  trust and manage swarms of agents.
-                </div>
-              </li>
-              <li>
-                <div class="item-title">Multi-agent simulation tooling</div>
-                <div class="item-meta">
-                  Lead developer of a human-centred multi-agent simulator (HARIS) used in human factors
-                  research for human–machine teaming. :contentReference[oaicite:1]{index=1}
-                </div>
-              </li>
-              <li>
-                <div class="item-title">Human-in-the-loop evaluation</div>
-                <div class="item-meta">
-                  Interest in how experimental design, visualisation quality and task demands affect
-                  performance in human–swarm systems. :contentReference[oaicite:2]{index=2}
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
+        </section>
 
-        <div>
-          <div class="card">
-            <div class="card-header">
-              <div class="card-title">Highlights</div>
-            </div>
-            <ul class="list-clean">
-              <li>
-                <div class="item-title">Best Demo – AAMAS 2023</div>
-                <div class="item-meta">
-                  Co-authored “Demonstrating Performance Benefits of Human–Swarm Teaming”, awarded best demo
-                  at AAMAS 2023. :contentReference[oaicite:3]{index=3}
-                </div>
-              </li>
-              <li>
-                <div class="item-title">Industry & teaching experience</div>
-                <div class="item-meta">
-                  Experience as a software intern at AWE, and as a programming lab demonstrator supporting
-                  first-year Computer Science students. :contentReference[oaicite:4]{index=4}
-                </div>
-              </li>
-              <li>
-                <div class="item-title">MEng Computer Science</div>
-                <div class="item-meta">
-                  Integrated MEng from the University of Southampton, with a focus on cyber-physical systems,
-                  evolutionary systems and AI. :contentReference[oaicite:5]{index=5}
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-    </main>
+    </div>
+</main>
 
-    <footer class="site-footer">
-      © <span id="year"></span> William Hunt. All rights reserved.
-    </footer>
-  </div>
-
-  <script>
-    function toggleMenu() {
-      const nav = document.getElementById("nav");
-      nav.classList.toggle("open");
-    }
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+<div id="footerMount"></div>
 </body>
 </html>

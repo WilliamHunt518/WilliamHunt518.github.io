@@ -1,0 +1,223 @@
+[
+  {
+    "id": "paper-user-study-predictive-modelling",
+    "title": "A user study evaluation of predictive formal modelling at runtime in human-swarm interaction",
+    "authors": [
+      "Abioye, Ayodeji O",
+      "Hunt, William",
+      "Gu, Yue",
+      "Schneiders, Eike",
+      "Naiseh, Mohammad",
+      "Archibald, Blair",
+      "Sevegnani, Michele",
+      "Ramchurn, Sarvapali D",
+      "Fischer, Joel E",
+      "Soorati, Mohammad D"
+    ],
+    "venue": "ACM Transactions on Human-Robot Interaction",
+    "year": 2025,
+    "type": "Journal",
+    "citations": 3,
+    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3610978.3640725",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:d1gkVwhDpl0C",
+    "image": "assets/img/pubs/paper-user-study-predictive-modelling.png"
+  },
+  {
+    "id": "paper-hmcf",
+    "title": "HMCF: A human-in-the-loop multi-robot collaboration framework based on large language models",
+    "authors": [
+      "Li, Zhaoxing",
+      "Wu, Wenbo",
+      "Wang, Yue",
+      "Xu, Yanran",
+      "Hunt, William",
+      "Stein, Sebastian"
+    ],
+    "venue": "arXiv:2505.00820",
+    "year": 2025,
+    "type": "Preprint",
+    "citations": 5,
+    "categories": ["LLM", "Multi-Robot/Agent"],
+    "pdf": "https://arxiv.org/pdf/2505.00820",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:Zph67rFs4hoC",
+    "image": "assets/img/pubs/paper-hmcf.png"
+  },
+  {
+    "id": "paper-survey-language-robotics",
+    "title": "A survey of language-based communication in robotics",
+    "authors": [
+      "Hunt, William",
+      "Ramchurn, Sarvapali D",
+      "Soorati, Mohammad D"
+    ],
+    "venue": "arXiv:2406.04086",
+    "year": 2024,
+    "type": "Preprint",
+    "citations": 19,
+    "categories": ["LLM", "Human Factors", "Multi-Robot/Agent"],
+    "pdf": "https://arxiv.org/pdf/2406.04086",
+    "scholar": "https://scholar.google.com/citations?user=5HQ0KaMAAAAJ&hl=en",
+    "image": "assets/img/pubs/paper-survey-language-robotics.png"
+  },
+  {
+    "id": "paper-marlin",
+    "title": "MARLIN: Multi-Agent Reinforcement Learning Guided by Language-Based Inter-Robot Negotiation",
+    "authors": [
+      "Godfrey, Toby",
+      "Hunt, William",
+      "Soorati, Mohammad D"
+    ],
+    "venue": "arXiv:2410.14383",
+    "year": 2024,
+    "type": "Preprint",
+    "citations": 3,
+    "categories": ["LLM", "Multi-Robot/Agent"],
+    "pdf": "https://arxiv.org/pdf/2410.14383",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:MXK_kJrjxJIC",
+    "image": "assets/img/pubs/paper-marlin.png"
+  },
+  {
+    "id": "paper-conversational-hil",
+    "title": "Conversational language models for human-in-the-loop multi-robot coordination",
+    "authors": [
+      "Hunt, William",
+      "Godfrey, Toby",
+      "Soorati, Mohammad D"
+    ],
+    "venue": "AAMAS",
+    "year": 2024,
+    "type": "Conference",
+    "citations": 16,
+    "categories": ["LLM", "Multi-Robot/Agent", "Human Factors"],
+    "pdf": "https://arxiv.org/pdf/2402.19166",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:UeHWp8X0CEIC",
+    "image": "assets/img/pubs/paper-conversational-hil.png"
+  },
+  {
+    "id": "paper-predictive-formal-modelling-demo",
+    "title": "The effect of predictive formal modelling at runtime on performance in human-swarm interaction",
+    "authors": [
+      "Abioye, Ayodeji O",
+      "Hunt, William",
+      "Gu, Yue",
+      "Schneiders, Eike",
+      "Naiseh, Mohammad",
+      "Fischer, Joel E",
+      "Ramchurn, Sarvapali D",
+      "Soorati, Mohammad D",
+      "Archibald, Blair",
+      "Sevegnani, Michele"
+    ],
+    "venue": "HRI Companion",
+    "year": 2024,
+    "type": "Conference",
+    "citations": 3,
+    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3610978.3640725",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:d1gkVwhDpl0C",
+    "image": "assets/img/pubs/paper-user-study-predictive-modelling.png"
+  },
+  {
+    "id": "paper-digital-twin",
+    "title": "Enabling trustworthiness in human-swarm systems through a digital twin",
+    "authors": [
+      "Soorati, Mohammad D",
+      "Naiseh, Mohammad",
+      "Hunt, William",
+      "Parnell, Katie",
+      "Clark, Jediah",
+      "Ramchurn, Sarvapali D"
+    ],
+    "venue": "Putting AI in the Critical Loop (Elsevier)",
+    "year": 2024,
+    "type": "Book chapter",
+    "citations": 5,
+    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "pdf": "https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B978044315988600008X",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:qjMakFHDy7sC",
+    "image": "assets/img/pubs/paper-digital-twin.png"
+  },
+  {
+    "id": "paper-adaptive-workload",
+    "title": "Adaptive human-swarm interaction based on workload measurement using functional near-infrared spectroscopy",
+    "authors": [
+      "Abioye, Ayodeji O",
+      "Landowska, Aleksandra",
+      "Hunt, William",
+      "Maior, Horia",
+      "Ramchurn, Sarvapali D",
+      "Naiseh, Mohammad",
+      "Banks, Alec",
+      "Soorati, Mohammad D"
+    ],
+    "venue": "arXiv:2405.07834",
+    "year": 2024,
+    "type": "Preprint",
+    "citations": 4,
+    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "pdf": "https://arxiv.org/pdf/2405.07834",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:IjCSPb-OGe4C",
+    "image": "assets/img/pubs/paper-adaptive-workload.png"
+  },
+  {
+    "id": "paper-successful-swarms-roman",
+    "title": "Successful swarms: operator situational awareness with modelling and verification at runtime",
+    "authors": [
+      "Gu, Yue",
+      "Hunt, William",
+      "Archibald, Blair",
+      "Xu, Mengwei",
+      "Sevegnani, Michele",
+      "Soorati, Mohammad D"
+    ],
+    "venue": "RO-MAN (IEEE)",
+    "year": 2023,
+    "type": "Conference",
+    "citations": 7,
+    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "pdf": "https://eprints.gla.ac.uk/300328/2/300328.pdf",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:9yKSN-GCB0IC",
+    "image": "assets/img/pubs/paper-successful-swarms-roman.png"
+  },
+  {
+    "id": "paper-visualisation-quality",
+    "title": "The effect of data visualisation quality and task density on human-swarm interaction",
+    "authors": [
+      "Abioye, Ayodeji O",
+      "Naiseh, Mohammad",
+      "Hunt, William",
+      "Clark, Jediah",
+      "Ramchurn, Sarvapali D",
+      "Soorati, Mohammad D"
+    ],
+    "venue": "RO-MAN (IEEE)",
+    "year": 2023,
+    "type": "Conference",
+    "citations": 7,
+    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "pdf": "https://arxiv.org/pdf/2307.08590",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:zYLM7Y9cAGgC",
+    "image": "assets/img/pubs/paper-visualisation-quality.png"
+  },
+  {
+    "id": "paper-aamas-demo",
+    "title": "Demonstrating performance benefits of human-swarm teaming",
+    "authors": [
+      "Hunt, William",
+      "Ryan, Jack",
+      "Abioye, Ayodeji O",
+      "Ramchurn, Sarvapali D",
+      "Soorati, Mohammad D"
+    ],
+    "venue": "AAMAS Demo Track",
+    "year": 2023,
+    "type": "Conference",
+    "citations": 8,
+    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "pdf": "https://arxiv.org/pdf/2303.12390",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:2osOgNQ5qMEC",
+    "image": "assets/img/pubs/paper-aamas-demo.png"
+  }
+]
+
