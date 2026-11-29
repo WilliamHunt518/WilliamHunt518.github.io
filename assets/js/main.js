@@ -9,7 +9,7 @@
 
   const items = Array.from(list.querySelectorAll(".pub"));
   let cat = "all";
-  let sort = "year";
+  let sort = "selected";
 
   function press(group, btn) {
     group.forEach((b) => {
@@ -23,11 +23,14 @@
       const cats = el.dataset.cats.split("|");
       el.hidden = !(cat === "all" || cats.includes(cat));
     });
-    const key = sort === "cites" ? "cites" : "year";
-    items
-      .slice()
-      .sort((a, b) => Number(b.dataset[key]) - Number(a.dataset[key]) || Number(b.dataset.year) - Number(a.dataset.year))
-      .forEach((el) => list.appendChild(el));
+    const n = (el, k) => Number(el.dataset[k]);
+    const byYear = (a, b) => n(b, "year") - n(a, "year");
+    const order = {
+      selected: (a, b) => n(a, "rank") - n(b, "rank") || byYear(a, b),
+      year: byYear,
+      cites: (a, b) => n(b, "cites") - n(a, "cites") || byYear(a, b),
+    }[sort];
+    items.slice().sort(order).forEach((el) => list.appendChild(el));
   }
 
   const catBtns = Array.from(controls.querySelectorAll("[data-cat]"));

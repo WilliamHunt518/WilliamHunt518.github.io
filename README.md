@@ -14,7 +14,7 @@ My personal site. It's a [Jekyll](https://jekyllrb.com/) site, which GitHub Page
 
 ## Add a paper
 
-Add an entry to `_data/publications.json`. Give it a unique `id`, which also becomes the `#anchor` on the home page. Set `featured: true` and a one-line `summary` if you want a sentence shown under it. Put the figure in `assets/img/pubs/` and a small copy (about 720px wide, `.webp`) in `assets/img/pubs/thumb/`.
+Add an entry to `_data/publications.json`. Give it a unique `id`, which also becomes the `#anchor` on the home page. Add a one-line `summary` if you want a sentence shown under it. To put a paper in the Selected group at the top, give it `"selected": 1` (2, 3, … sets the order). Put the figure in `assets/img/pubs/` and a small copy (about 720px wide, `.webp`) in `assets/img/pubs/thumb/`.
 
 ## Write a blog post for a paper
 

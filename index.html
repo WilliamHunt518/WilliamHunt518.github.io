@@ -2,15 +2,17 @@
 layout: default
 ---
 {%- assign pubs = site.data.publications | sort: "year" | reverse -%}
+{%- assign selected = site.data.publications | where_exp: "p", "p.selected" | sort: "selected" -%}
+{%- assign others = pubs | where_exp: "p", "p.selected == nil" -%}
 {%- assign total_cites = 0 -%}{%- for p in pubs -%}{%- assign total_cites = total_cites | plus: p.citations -%}{%- endfor -%}
 {%- assign cats = "" | split: "" -%}{%- for p in pubs -%}{%- assign cats = cats | concat: p.categories -%}{%- endfor -%}{%- assign cats = cats | uniq | sort -%}
 
 <section class="hero wrap">
   <div class="hero-text">
-    <p class="eyebrow">Senior Research Assistant, Responsible AI UK<br>PhD candidate, University of Southampton</p>
+    <p class="eyebrow">Expert in human control of robot swarms</p>
     <h1>William Hunt</h1>
     <p class="lede">My research focuses on how a human can command and control a swarm of autonomous robots to solve high-stakes, real-world tasks.</p>
-    <p class="hero-note">I develop and evaluate interactive systems that help operators understand, trust and manage these AI agents, from simulation environments to language-based interaction.</p>
+    <p class="hero-note">I build systems for operators to understand, trust and manage AI agents and robots.</p>
     <p class="actions">
       <a class="btn btn-primary" href="mailto:{{ site.email }}">Email me</a>
       {%- if site.cv != "" %}<a class="btn" href="{{ site.cv | relative_url }}">CV (PDF)</a>{% endif %}
@@ -63,17 +65,17 @@ layout: default
       <p class="eyebrow">Project</p>
       <h2>HARIS</h2>
       <p class="feature-sub">Human And Robot Interactive Swarm simulator</p>
-      <p>HARIS is an open simulator in which one operator tasks a team of simulated drones and ground vehicles over a live map. Every interface feature can be switched on or off per experiment, so a study condition is a JSON file rather than a code change.</p>
+      <p>HARIS is an open simulator in which one operator commands a team of simulated drones and ground vehicles over a live map. Its flexible interfaces let researchers explore different interaction modalities and measure how each one shapes the operator's understanding, trust and performance.</p>
       <p>I'm its lead developer. It has been the platform for seven published studies and demos, including 180 participants in our predictive-modelling studies, and won Best Demo at AAMAS 2023.</p>
-      <p><strong>HARIS Moongazer</strong> is the newest version. It runs entirely in the browser, with operator lenses, predictive what-if checks and scan triage built in.</p>
+      <p>Project Moongazer is the next phase of HARIS development, bringing the platform to the browser with richer tools for supervising a swarm.</p>
       <p class="actions">
-        <a class="btn btn-primary" href="{{ site.moongazer }}">Visit the Moongazer site</a>
+        <a class="btn btn-primary" href="{{ site.moongazer }}">Visit the HARIS site</a>
         <a class="btn" href="{{ site.moongazer }}app/">Try the demo</a>
       </p>
     </div>
     <figure class="feature-media">
       <img src="{{ '/assets/img/haris/overview.webp' | relative_url }}" alt="The HARIS operator view: drones over a satellite map with a task panel" loading="lazy">
-      <figcaption>The HARIS operator view in Moongazer.</figcaption>
+      <figcaption>The HARIS operator view.</figcaption>
     </figure>
   </div>
 </section>
@@ -82,7 +84,7 @@ layout: default
   <div class="wrap">
     <header class="section-head">
       <h2>Publications</h2>
-      <p>Everything I've co-authored, newest first. Where I've written a plain-language write-up, the title links to it.</p>
+      <p>Selected papers first, then everything else I've co-authored, newest first. Where I've written a plain-language write-up, the title links to it.</p>
     </header>
     <div class="pub-controls" hidden>
       <div class="chips" role="group" aria-label="Filter by topic">
@@ -93,12 +95,16 @@ layout: default
       </div>
       <div class="chips" role="group" aria-label="Sort">
         <span class="muted">Sort by</span>
-        <button class="chip is-active" type="button" data-sort="year" aria-pressed="true">Year</button>
+        <button class="chip is-active" type="button" data-sort="selected" aria-pressed="true">Selected first</button>
+        <button class="chip" type="button" data-sort="year" aria-pressed="false">Year</button>
         <button class="chip" type="button" data-sort="cites" aria-pressed="false">Citations</button>
       </div>
     </div>
     <div class="pub-list" id="pubList">
-      {%- for pub in pubs %}
+      {%- for pub in selected %}
+      {% include pub.html pub=pub %}
+      {%- endfor %}
+      {%- for pub in others %}
       {% include pub.html pub=pub %}
       {%- endfor %}
     </div>

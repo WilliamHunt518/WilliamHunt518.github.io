@@ -9,9 +9,9 @@
       "Ramchurn, Sarvapali D",
       "Soorati, Mohammad D"
     ],
-    "venue": "arXiv:2604.21707",
+    "venue": "AHFE 2026",
     "year": 2026,
-    "type": "Preprint",
+    "type": "Conference",
     "citations": 0,
     "categories": [
       "Swarm Robotics",
@@ -20,7 +20,8 @@
     "pdf": "https://arxiv.org/pdf/2604.21707",
     "scholar": "",
     "image": "",
-    "thumb": ""
+    "thumb": "",
+    "selected": 1
   },
   {
     "id": "paper-user-study-predictive-modelling",
@@ -49,7 +50,8 @@
     "pdf": "",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:d1gkVwhDpl0C",
     "image": "assets/img/pubs/paper-user-study-predictive-modelling.png",
-    "thumb": "assets/img/pubs/thumb/paper-user-study-predictive-modelling.webp"
+    "thumb": "assets/img/pubs/thumb/paper-user-study-predictive-modelling.webp",
+    "selected": 3
   },
   {
     "id": "paper-hmcf",
@@ -95,9 +97,9 @@
     "pdf": "https://arxiv.org/pdf/2406.04086",
     "scholar": "https://scholar.google.com/citations?user=5HQ0KaMAAAAJ&hl=en",
     "image": "assets/img/pubs/paper-survey-language-robotics.png",
-    "featured": true,
     "summary": "A survey of how language is starting to be used in multi-human, multi-robot systems.",
-    "thumb": "assets/img/pubs/thumb/paper-survey-language-robotics.webp"
+    "thumb": "assets/img/pubs/thumb/paper-survey-language-robotics.webp",
+    "selected": 4
   },
   {
     "id": "paper-marlin",
@@ -140,7 +142,6 @@
     "pdf": "https://arxiv.org/pdf/2402.19166",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:UeHWp8X0CEIC",
     "image": "assets/img/pubs/paper-conversational-hil.png",
-    "featured": true,
     "summary": "An AAMAS 2024 demo using large language models to coordinate robots with a human in the loop.",
     "thumb": "assets/img/pubs/thumb/paper-conversational-hil.webp"
   },
@@ -171,7 +172,6 @@
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3610978.3640725",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:d1gkVwhDpl0C",
     "image": "assets/img/pubs/paper-user-study-predictive-modelling.png",
-    "featured": true,
     "summary": "Integrating a formal model of the swarm to give the operator grounded predictions.",
     "thumb": "assets/img/pubs/thumb/paper-user-study-predictive-modelling.webp"
   },
@@ -275,7 +275,6 @@
     "pdf": "https://arxiv.org/pdf/2307.08590",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:zYLM7Y9cAGgC",
     "image": "assets/img/pubs/paper-visualisation-quality.png",
-    "featured": true,
     "summary": "A study where operators could request higher-quality data by sending a drone back to a point of interest.",
     "thumb": "assets/img/pubs/thumb/paper-visualisation-quality.webp"
   },
@@ -301,8 +300,8 @@
     "pdf": "https://arxiv.org/pdf/2303.12390",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:2osOgNQ5qMEC",
     "image": "assets/img/pubs/paper-aamas-demo.png",
-    "featured": true,
     "summary": "Winner of the Best Demo Award at AAMAS 2023.",
-    "thumb": "assets/img/pubs/thumb/paper-aamas-demo.webp"
+    "thumb": "assets/img/pubs/thumb/paper-aamas-demo.webp",
+    "selected": 2
   }
 ]

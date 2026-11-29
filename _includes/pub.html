@@ -1,9 +1,9 @@
 {%- assign pub = include.pub -%}
 {%- assign post = site.papers | where: "pub", pub.id | first -%}
 {%- assign kind = pub.type | downcase -%}
-<article class="pub" id="{{ pub.id }}" data-cats="{{ pub.categories | join: '|' }}" data-year="{{ pub.year }}" data-cites="{{ pub.citations }}" data-preprint="{% if kind contains 'preprint' %}1{% else %}0{% endif %}">
+<article class="pub" id="{{ pub.id }}" data-cats="{{ pub.categories | join: '|' }}" data-year="{{ pub.year }}" data-cites="{{ pub.citations }}" data-rank="{% if pub.selected %}{{ pub.selected }}{% else %}99{% endif %}" data-preprint="{% if kind contains 'preprint' %}1{% else %}0{% endif %}">
   <div class="pub-body">
-    <p class="pub-venue"><span>{{ pub.year }}</span> {{ pub.venue }}{% if pub.type %} · {{ pub.type }}{% endif %}</p>
+    <p class="pub-venue">{% if pub.selected %}<b class="badge">Selected</b>{% endif %}<span>{{ pub.year }}</span> {{ pub.venue }}{% if pub.type %} · {{ pub.type }}{% endif %}</p>
     <h3 class="pub-title">{% if post %}<a href="{{ post.url | relative_url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
     <p class="pub-authors">{% include authors.html authors=pub.authors %}</p>
     {%- if pub.summary %}<p class="pub-summary">{{ pub.summary }}</p>{% endif %}
