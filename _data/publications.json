@@ -18,10 +18,15 @@
     "year": 2025,
     "type": "Journal",
     "citations": 3,
-    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "categories": [
+      "Swarm Robotics",
+      "Human Factors",
+      "HARIS Simulator"
+    ],
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3610978.3640725",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:d1gkVwhDpl0C",
-    "image": "assets/img/pubs/paper-user-study-predictive-modelling.png"
+    "image": "assets/img/pubs/paper-user-study-predictive-modelling.png",
+    "thumb": "assets/img/pubs/thumb/paper-user-study-predictive-modelling.webp"
   },
   {
     "id": "paper-hmcf",
@@ -38,10 +43,14 @@
     "year": 2025,
     "type": "Preprint",
     "citations": 5,
-    "categories": ["LLM", "Multi-Robot/Agent"],
+    "categories": [
+      "LLM",
+      "Multi-Robot/Agent"
+    ],
     "pdf": "https://arxiv.org/pdf/2505.00820",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:Zph67rFs4hoC",
-    "image": "assets/img/pubs/paper-hmcf.png"
+    "image": "assets/img/pubs/paper-hmcf.png",
+    "thumb": "assets/img/pubs/thumb/paper-hmcf.webp"
   },
   {
     "id": "paper-survey-language-robotics",
@@ -55,10 +64,17 @@
     "year": 2024,
     "type": "Preprint",
     "citations": 19,
-    "categories": ["LLM", "Human Factors", "Multi-Robot/Agent"],
+    "categories": [
+      "LLM",
+      "Human Factors",
+      "Multi-Robot/Agent"
+    ],
     "pdf": "https://arxiv.org/pdf/2406.04086",
     "scholar": "https://scholar.google.com/citations?user=5HQ0KaMAAAAJ&hl=en",
-    "image": "assets/img/pubs/paper-survey-language-robotics.png"
+    "image": "assets/img/pubs/paper-survey-language-robotics.png",
+    "featured": true,
+    "summary": "A survey of how language is starting to be used in multi-human, multi-robot systems.",
+    "thumb": "assets/img/pubs/thumb/paper-survey-language-robotics.webp"
   },
   {
     "id": "paper-marlin",
@@ -72,10 +88,14 @@
     "year": 2024,
     "type": "Preprint",
     "citations": 3,
-    "categories": ["LLM", "Multi-Robot/Agent"],
+    "categories": [
+      "LLM",
+      "Multi-Robot/Agent"
+    ],
     "pdf": "https://arxiv.org/pdf/2410.14383",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:MXK_kJrjxJIC",
-    "image": "assets/img/pubs/paper-marlin.png"
+    "image": "assets/img/pubs/paper-marlin.png",
+    "thumb": "assets/img/pubs/thumb/paper-marlin.webp"
   },
   {
     "id": "paper-conversational-hil",
@@ -89,10 +109,17 @@
     "year": 2024,
     "type": "Conference",
     "citations": 16,
-    "categories": ["LLM", "Multi-Robot/Agent", "Human Factors"],
+    "categories": [
+      "LLM",
+      "Multi-Robot/Agent",
+      "Human Factors"
+    ],
     "pdf": "https://arxiv.org/pdf/2402.19166",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:UeHWp8X0CEIC",
-    "image": "assets/img/pubs/paper-conversational-hil.png"
+    "image": "assets/img/pubs/paper-conversational-hil.png",
+    "featured": true,
+    "summary": "An AAMAS 2024 demo using large language models to coordinate robots with a human in the loop.",
+    "thumb": "assets/img/pubs/thumb/paper-conversational-hil.webp"
   },
   {
     "id": "paper-predictive-formal-modelling-demo",
@@ -113,10 +140,17 @@
     "year": 2024,
     "type": "Conference",
     "citations": 3,
-    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "categories": [
+      "Swarm Robotics",
+      "Human Factors",
+      "HARIS Simulator"
+    ],
     "pdf": "https://dl.acm.org/doi/pdf/10.1145/3610978.3640725",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:d1gkVwhDpl0C",
-    "image": "assets/img/pubs/paper-user-study-predictive-modelling.png"
+    "image": "assets/img/pubs/paper-user-study-predictive-modelling.png",
+    "featured": true,
+    "summary": "Integrating a formal model of the swarm to give the operator grounded predictions.",
+    "thumb": "assets/img/pubs/thumb/paper-user-study-predictive-modelling.webp"
   },
   {
     "id": "paper-digital-twin",
@@ -133,10 +167,15 @@
     "year": 2024,
     "type": "Book chapter",
     "citations": 5,
-    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "categories": [
+      "Swarm Robotics",
+      "Human Factors",
+      "HARIS Simulator"
+    ],
     "pdf": "https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B978044315988600008X",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:qjMakFHDy7sC",
-    "image": "assets/img/pubs/paper-digital-twin.png"
+    "image": "assets/img/pubs/paper-digital-twin.png",
+    "thumb": "assets/img/pubs/thumb/paper-digital-twin.webp"
   },
   {
     "id": "paper-adaptive-workload",
@@ -155,10 +194,15 @@
     "year": 2024,
     "type": "Preprint",
     "citations": 4,
-    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "categories": [
+      "Swarm Robotics",
+      "Human Factors",
+      "HARIS Simulator"
+    ],
     "pdf": "https://arxiv.org/pdf/2405.07834",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:IjCSPb-OGe4C",
-    "image": "assets/img/pubs/paper-adaptive-workload.png"
+    "image": "assets/img/pubs/paper-adaptive-workload.png",
+    "thumb": "assets/img/pubs/thumb/paper-adaptive-workload.webp"
   },
   {
     "id": "paper-successful-swarms-roman",
@@ -175,10 +219,15 @@
     "year": 2023,
     "type": "Conference",
     "citations": 7,
-    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "categories": [
+      "Swarm Robotics",
+      "Human Factors",
+      "HARIS Simulator"
+    ],
     "pdf": "https://eprints.gla.ac.uk/300328/2/300328.pdf",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:9yKSN-GCB0IC",
-    "image": "assets/img/pubs/paper-successful-swarms-roman.png"
+    "image": "assets/img/pubs/paper-successful-swarms-roman.png",
+    "thumb": "assets/img/pubs/thumb/paper-successful-swarms-roman.webp"
   },
   {
     "id": "paper-visualisation-quality",
@@ -195,10 +244,17 @@
     "year": 2023,
     "type": "Conference",
     "citations": 7,
-    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "categories": [
+      "Swarm Robotics",
+      "Human Factors",
+      "HARIS Simulator"
+    ],
     "pdf": "https://arxiv.org/pdf/2307.08590",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:zYLM7Y9cAGgC",
-    "image": "assets/img/pubs/paper-visualisation-quality.png"
+    "image": "assets/img/pubs/paper-visualisation-quality.png",
+    "featured": true,
+    "summary": "A study where operators could request higher-quality data by sending a drone back to a point of interest.",
+    "thumb": "assets/img/pubs/thumb/paper-visualisation-quality.webp"
   },
   {
     "id": "paper-aamas-demo",
@@ -214,10 +270,16 @@
     "year": 2023,
     "type": "Conference",
     "citations": 8,
-    "categories": ["Swarm Robotics", "Human Factors", "HARIS Simulator"],
+    "categories": [
+      "Swarm Robotics",
+      "Human Factors",
+      "HARIS Simulator"
+    ],
     "pdf": "https://arxiv.org/pdf/2303.12390",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:2osOgNQ5qMEC",
-    "image": "assets/img/pubs/paper-aamas-demo.png"
+    "image": "assets/img/pubs/paper-aamas-demo.png",
+    "featured": true,
+    "summary": "Winner of the Best Demo Award at AAMAS 2023.",
+    "thumb": "assets/img/pubs/thumb/paper-aamas-demo.webp"
   }
 ]
-

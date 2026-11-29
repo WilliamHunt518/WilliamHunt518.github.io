@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{%- assign pub = site.data.publications | where: "id", page.pub | first -%}
+<article class="paper wrap narrow">
+  <p class="eyebrow"><a href="{{ '/#publications' | relative_url }}">← All publications</a></p>
+  {%- if pub %}
+  <p class="pub-venue"><span>{{ pub.year }}</span> {{ pub.venue }}{% if pub.type %} · {{ pub.type }}{% endif %}</p>
+  {%- endif %}
+  <h1 class="paper-title">{{ page.headline | default: pub.title | default: page.title }}</h1>
+  {%- if pub %}
+  <p class="pub-authors">{% include authors.html authors=pub.authors %}</p>
+  <p class="pub-links">
+    {%- if pub.pdf and pub.pdf != "" %}<a class="link-strong" href="{{ pub.pdf }}">Read the paper (PDF)</a>{% endif -%}
+    <a href="{% if pub.scholar and pub.scholar != '' %}{{ pub.scholar }}{% else %}https://scholar.google.com/scholar?q={{ pub.title | url_encode }}{% endif %}">Google Scholar</a>
+  </p>
+  {%- endif %}
+  {%- assign hero = page.image | default: pub.image %}
+  {%- if hero %}
+  <figure class="paper-figure"><img src="{{ hero | relative_url }}" alt="{{ page.image_alt | default: 'Figure from the paper' }}"></figure>
+  {%- endif %}
+  <div class="prose">
+{{ content }}
+  </div>
+</article>
