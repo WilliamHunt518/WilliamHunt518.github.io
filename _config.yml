@@ -2,9 +2,9 @@
 title: William Hunt
 tagline: Human–swarm teaming and multi-agent AI
 description: >-
-  William Hunt is a PhD researcher at the University of Southampton working on how
-  people supervise and team with swarms of autonomous robots, and on language-based
-  human–robot interaction.
+  William Hunt is a Senior Research Assistant at Responsible AI UK and a PhD candidate
+  at the University of Southampton, researching how people command and team with
+  swarms of autonomous robots, and language-based human–robot interaction.
 url: "https://williamhunt518.github.io"
 baseurl: ""
 
@@ -14,6 +14,9 @@ github: https://github.com/WilliamHunt518
 linkedin: https://www.linkedin.com/in/william-hunt-905a51151/
 scholar: https://scholar.google.com/citations?user=5HQ0KaMAAAAJ
 moongazer: https://williamhunt518.github.io/haris-moongazer/
+
+# Citation count shown in the hero (Google Scholar total). Remove to sum the counts in _data/publications.json.
+citations: "100+"
 
 # Optional files. Drop them into assets/ and fill these in, and they appear on the site.
 headshot: ""          # e.g. assets/img/headshot.jpg

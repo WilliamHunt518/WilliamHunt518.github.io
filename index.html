@@ -7,10 +7,10 @@ layout: default
 
 <section class="hero wrap">
   <div class="hero-text">
-    <p class="eyebrow">PhD researcher · University of Southampton</p>
+    <p class="eyebrow">Senior Research Assistant, Responsible AI UK<br>PhD candidate, University of Southampton</p>
     <h1>William Hunt</h1>
-    <p class="lede">I research how one person can supervise a whole swarm of autonomous robots, and how language can help people and robots work together.</p>
-    <p class="hero-note">I'm finishing my PhD in the MINDS Centre for Doctoral Training in Q4 2026, and I'm open to research roles in academia and industry.</p>
+    <p class="lede">My research focuses on how a human can command and control a swarm of autonomous robots to solve high-stakes, real-world tasks.</p>
+    <p class="hero-note">I develop and evaluate interactive systems that help operators understand, trust and manage these AI agents, from simulation environments to language-based interaction.</p>
     <p class="actions">
       <a class="btn btn-primary" href="mailto:{{ site.email }}">Email me</a>
       {%- if site.cv != "" %}<a class="btn" href="{{ site.cv | relative_url }}">CV (PDF)</a>{% endif %}
@@ -25,7 +25,7 @@ layout: default
     {%- endif %}
     <dl class="facts">
       <div><dt>Best Demo</dt><dd>AAMAS 2023</dd></div>
-      <div><dt>{{ pubs.size }} papers</dt><dd>{{ total_cites }} citations</dd></div>
+      <div><dt>{{ site.citations | default: total_cites }} citations</dt><dd><a href="{{ site.scholar }}">On Google Scholar</a></dd></div>
       <div><dt>Lead developer</dt><dd>HARIS swarm simulator</dd></div>
     </dl>
   </aside>
@@ -35,7 +35,7 @@ layout: default
   <div class="wrap">
     <header class="section-head">
       <h2>What I work on</h2>
-      <p>My work sits where multi-agent AI meets human factors: building systems people can actually command, understand and trust, then testing them with real users.</p>
+      <p>My work sits where multi-agent AI meets human factors. I enjoy collaborating across disciplines, and much of my research has applications in high-impact, safety- and mission-critical domains, including defence.</p>
     </header>
     <div class="themes">
       <div class="theme">
@@ -110,17 +110,24 @@ layout: default
     <header class="section-head"><h2>Experience</h2></header>
     <ol class="timeline">
       <li>
+        <p class="when">Nov 2026 – present</p>
+        <div>
+          <h3>Senior Research Assistant, Responsible AI UK</h3>
+          <p>An early postdoc at Responsible AI UK (RAi), working across several projects. More to come.</p>
+        </div>
+      </li>
+      <li>
         <p class="when">Sep 2022 – present</p>
         <div>
-          <h3>PhD researcher, University of Southampton</h3>
-          <p>PhD research in the MINDS Centre for Doctoral Training on swarm robotics and human–swarm interaction, with a focus on self-organisation, roles, specialisation and distributed multi-agent learning in interactive settings.</p>
+          <h3>PhD candidate, University of Southampton</h3>
+          <p>PhD in the MINDS Centre for Doctoral Training, researching swarm robotics with a varied focus: the emergence of self-organisation, roles and specialism; human–swarm interaction; and distributed machine learning in the swarm context.</p>
         </div>
       </li>
       <li>
         <p class="when">Oct 2021 – Sep 2022</p>
         <div>
-          <h3>Research Assistant, UKRI Trustworthy Autonomous Systems Hub</h3>
-          <p>Developed the HARIS human–swarm simulator, contributed to experiment design, and co-authored research on human–machine teaming interfaces and their evaluation.</p>
+          <h3>Research Assistant in Human–Machine Teaming, UKRI Trustworthy Autonomous Systems Hub</h3>
+          <p>Spent most of the year developing the HARIS swarm simulator, which is now actively used to study human–swarm interaction. I also helped with experiment design and co-authored work on the topic.</p>
         </div>
       </li>
       <li>
@@ -135,7 +142,7 @@ layout: default
       <h3>Core expertise</h3>
       <ul class="tags">
         <li>Human–swarm interaction</li><li>Trustworthy interfaces</li><li>Multi-agent AI</li>
-        <li>Simulation design</li><li>Human-in-the-loop evaluation</li><li>LLMs for human–robot interaction</li>
+        <li>Simulation design</li><li>Human-in-the-loop evaluation</li><li>LLMs for human–robot interaction</li><li>Human factors engineering</li>
       </ul>
     </div>
   </div>
@@ -145,7 +152,7 @@ layout: default
   <div class="wrap contact">
     <div>
       <h2>Get in touch</h2>
-      <p>I'm always happy to talk about new projects, research ideas or collaborations. If you have a role you think would be a good fit after my PhD, please reach out.</p>
+      <p>I'm always happy to talk about new projects, research ideas or collaborations. Feel free to reach out.</p>
     </div>
     <div class="contact-card">
       <p class="contact-email"><a href="mailto:{{ site.email }}">{{ site.email }}</a>
