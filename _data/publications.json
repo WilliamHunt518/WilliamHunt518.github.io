@@ -1,5 +1,28 @@
 [
   {
+    "id": "paper-swarm-size-workload",
+    "title": "Effects of swarm size variability on operator workload",
+    "authors": [
+      "Hunt, William",
+      "Landowska, Aleksandra",
+      "Maior, Horia A",
+      "Ramchurn, Sarvapali D",
+      "Soorati, Mohammad D"
+    ],
+    "venue": "arXiv:2604.21707",
+    "year": 2026,
+    "type": "Preprint",
+    "citations": 0,
+    "categories": [
+      "Swarm Robotics",
+      "Human Factors"
+    ],
+    "pdf": "https://arxiv.org/pdf/2604.21707",
+    "scholar": "",
+    "image": "",
+    "thumb": ""
+  },
+  {
     "id": "paper-user-study-predictive-modelling",
     "title": "A user study evaluation of predictive formal modelling at runtime in human-swarm interaction",
     "authors": [
@@ -14,16 +37,16 @@
       "Fischer, Joel E",
       "Soorati, Mohammad D"
     ],
-    "venue": "ACM Transactions on Human-Robot Interaction",
+    "venue": "ACM Transactions on Human-Robot Interaction 14(4)",
     "year": 2025,
     "type": "Journal",
-    "citations": 3,
+    "citations": 4,
     "categories": [
       "Swarm Robotics",
       "Human Factors",
       "HARIS Simulator"
     ],
-    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3610978.3640725",
+    "pdf": "",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:d1gkVwhDpl0C",
     "image": "assets/img/pubs/paper-user-study-predictive-modelling.png",
     "thumb": "assets/img/pubs/thumb/paper-user-study-predictive-modelling.webp"
@@ -39,10 +62,10 @@
       "Hunt, William",
       "Stein, Sebastian"
     ],
-    "venue": "arXiv:2505.00820",
+    "venue": "PRIMA 2025",
     "year": 2025,
-    "type": "Preprint",
-    "citations": 5,
+    "type": "Conference",
+    "citations": 18,
     "categories": [
       "LLM",
       "Multi-Robot/Agent"
@@ -63,7 +86,7 @@
     "venue": "arXiv:2406.04086",
     "year": 2024,
     "type": "Preprint",
-    "citations": 19,
+    "citations": 37,
     "categories": [
       "LLM",
       "Human Factors",
@@ -87,7 +110,7 @@
     "venue": "arXiv:2410.14383",
     "year": 2024,
     "type": "Preprint",
-    "citations": 3,
+    "citations": 8,
     "categories": [
       "LLM",
       "Multi-Robot/Agent"
@@ -108,7 +131,7 @@
     "venue": "AAMAS",
     "year": 2024,
     "type": "Conference",
-    "citations": 16,
+    "citations": 24,
     "categories": [
       "LLM",
       "Multi-Robot/Agent",
@@ -139,7 +162,7 @@
     "venue": "HRI Companion",
     "year": 2024,
     "type": "Conference",
-    "citations": 3,
+    "citations": 4,
     "categories": [
       "Swarm Robotics",
       "Human Factors",
@@ -166,7 +189,7 @@
     "venue": "Putting AI in the Critical Loop (Elsevier)",
     "year": 2024,
     "type": "Book chapter",
-    "citations": 5,
+    "citations": 8,
     "categories": [
       "Swarm Robotics",
       "Human Factors",
@@ -193,7 +216,7 @@
     "venue": "arXiv:2405.07834",
     "year": 2024,
     "type": "Preprint",
-    "citations": 4,
+    "citations": 5,
     "categories": [
       "Swarm Robotics",
       "Human Factors",
@@ -218,7 +241,7 @@
     "venue": "RO-MAN (IEEE)",
     "year": 2023,
     "type": "Conference",
-    "citations": 7,
+    "citations": 9,
     "categories": [
       "Swarm Robotics",
       "Human Factors",
@@ -269,7 +292,7 @@
     "venue": "AAMAS Demo Track",
     "year": 2023,
     "type": "Conference",
-    "citations": 8,
+    "citations": 10,
     "categories": [
       "Swarm Robotics",
       "Human Factors",

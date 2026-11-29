@@ -25,7 +25,7 @@ layout: default
     {%- endif %}
     <dl class="facts">
       <div><dt>Best Demo</dt><dd>AAMAS 2023</dd></div>
-      <div><dt>{{ site.citations | default: total_cites }} citations</dt><dd><a href="{{ site.scholar }}">On Google Scholar</a></dd></div>
+      <div><dt>{% if site.citations != "" %}{{ site.citations }}{% else %}{{ total_cites }}{% endif %} citations</dt><dd><a href="{{ site.scholar }}">On Google Scholar</a></dd></div>
       <div><dt>Lead developer</dt><dd>HARIS swarm simulator</dd></div>
     </dl>
   </aside>
