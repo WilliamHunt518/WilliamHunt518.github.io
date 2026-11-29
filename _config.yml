@@ -18,7 +18,7 @@ moongazer: https://williamhunt518.github.io/haris-moongazer/
 citations: ""
 
 # Optional files. Drop them into assets/ and fill these in, and they appear on the site.
-headshot: ""          # e.g. assets/img/headshot.jpg
+headshot: assets/img/headshot.jpg
 cv: ""                # e.g. assets/William_Hunt_CV.pdf
 
 # One write-up page per paper lives in _papers/ (see README.md)

@@ -60,12 +60,12 @@ p{margin:0}
 .hero h1{font-size:clamp(44px,7vw,76px);font-weight:500;letter-spacing:-.015em}
 .lede{font:400 clamp(21px,2.4vw,26px)/1.4 var(--serif);color:var(--ink-2);margin-top:20px;max-width:30em}
 .hero-note{margin-top:18px;color:var(--muted);max-width:36em}
-.headshot{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;margin-bottom:24px;filter:saturate(.9)}
+.headshot{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:4px;margin-bottom:24px}
 .facts{margin:0;border-top:1px solid var(--ink)}
 .facts div{padding:12px 0;border-bottom:1px solid var(--rule)}
 .facts dt{font:500 20px/1.2 var(--serif)}
 .facts dd{margin:2px 0 0;color:var(--muted);font-size:14px}
-@media (max-width:760px){.hero{grid-template-columns:1fr;gap:36px;padding-top:48px;padding-bottom:48px}.hero-side{max-width:360px}}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:36px;padding-top:48px;padding-bottom:48px}.hero-side{max-width:360px}.headshot{max-width:200px}}
 
 /* Sections */
 .section{padding:80px 0;border-top:1px solid var(--rule)}
