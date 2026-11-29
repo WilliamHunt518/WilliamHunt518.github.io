@@ -1,0 +1,33 @@
+# Site settings. Edit these to change what appears across the site.
+title: William Hunt
+tagline: Human–swarm teaming and multi-agent AI
+description: >-
+  William Hunt researches human control of robot swarms: building systems for
+  operators to understand, trust and manage AI agents and robots.
+url: "https://williamhunt518.github.io"
+baseurl: ""
+
+# Links shown in the header and contact section
+email: W.Hunt@soton.ac.uk
+github: https://github.com/WilliamHunt518
+linkedin: https://www.linkedin.com/in/william-hunt-905a51151/
+scholar: https://scholar.google.com/citations?user=5HQ0KaMAAAAJ
+moongazer: https://williamhunt518.github.io/haris-moongazer/
+
+# Citation count shown in the hero. Leave empty to add up the counts in _data/publications.json.
+citations: ""
+
+# Optional files. Drop them into assets/ and fill these in, and they appear on the site.
+headshot: assets/img/headshot.jpg
+cv: ""                # e.g. assets/William_Hunt_CV.pdf
+
+# One write-up page per paper lives in _papers/ (see README.md)
+collections:
+  papers:
+    output: true
+    permalink: /papers/:name/
+
+markdown: kramdown
+exclude:
+  - README.md
+  - .idea

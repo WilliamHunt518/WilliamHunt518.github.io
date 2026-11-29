@@ -1,0 +1,17 @@
+{%- comment -%} Turns "Last, First M" into "First M. Last" and highlights William Hunt. {%- endcomment -%}
+{%- for a in include.authors -%}
+  {%- assign parts = a | split: ", " -%}
+  {%- assign full = a -%}
+  {%- if parts.size > 1 -%}
+    {%- assign names = parts[1] | split: " " -%}
+    {%- assign full = "" -%}
+    {%- for n in names -%}
+      {%- assign word = n -%}
+      {%- if n.size == 1 -%}{%- assign word = n | append: "." -%}{%- endif -%}
+      {%- assign full = full | append: word | append: " " -%}
+    {%- endfor -%}
+    {%- assign full = full | append: parts[0] -%}
+  {%- endif -%}
+  {%- if parts[0] == "Hunt" -%}<strong>{{ full }}</strong>{%- else -%}{{ full }}{%- endif -%}
+  {%- unless forloop.last -%}, {% endunless -%}
+{%- endfor -%}

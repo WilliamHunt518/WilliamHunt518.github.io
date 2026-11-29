@@ -1,41 +1,173 @@
-<!doctype html>
-<html lang="en">
-<head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>William Hunt · Home</title>
-    <link rel="stylesheet" href="assets/css/styles.css" />
-    <script defer src="assets/js/main.js"></script>
-</head>
+---
+layout: default
+---
+{%- assign pubs = site.data.publications | sort: "year" | reverse -%}
+{%- assign selected = site.data.publications | where_exp: "p", "p.selected" | sort: "selected" -%}
+{%- assign others = pubs | where_exp: "p", "p.selected == nil" -%}
+{%- assign total_cites = 0 -%}{%- for p in pubs -%}{%- assign total_cites = total_cites | plus: p.citations -%}{%- endfor -%}
+{%- assign cats = "" | split: "" -%}{%- for p in pubs -%}{%- assign cats = cats | concat: p.categories -%}{%- endfor -%}{%- assign cats = cats | uniq | sort -%}
 
-<body data-page="home">
-<div id="headerMount"></div>
-
-<!-- Full-width banner (like the template) -->
-<section class="banner" style="--banner-image: url('assets/img/LinkedInBanner1.png');">
-
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="eyebrow">Expert in human control of robot swarms</p>
+    <h1>William Hunt</h1>
+    <p class="lede">My research focuses on how a human can command and control a swarm of autonomous robots to solve high-stakes, real-world tasks.</p>
+    <p class="hero-note">I build systems for operators to understand, trust and manage AI agents and robots.</p>
+    <p class="actions">
+      <a class="btn btn-primary" href="mailto:{{ site.email }}">Email me</a>
+      {%- if site.cv != "" %}<a class="btn" href="{{ site.cv | relative_url }}">CV (PDF)</a>{% endif %}
+      <a class="btn" href="{{ site.scholar }}">Google Scholar</a>
+      <a class="btn" href="{{ site.github }}">GitHub</a>
+      <a class="btn" href="{{ site.linkedin }}">LinkedIn</a>
+    </p>
+  </div>
+  <aside class="hero-side">
+    {%- if site.headshot != "" %}
+    <img class="headshot" src="{{ site.headshot | relative_url }}" alt="William Hunt giving a talk" width="320" height="320">
+    {%- endif %}
+    <dl class="facts">
+      <div><dt>Best Demo</dt><dd>AAMAS 2023</dd></div>
+      <div><dt>{% if site.citations != "" %}{{ site.citations }}{% else %}{{ total_cites }}{% endif %} citations</dt><dd><a href="{{ site.scholar }}">On Google Scholar</a></dd></div>
+      <div><dt>Lead developer</dt><dd>HARIS swarm simulator</dd></div>
+    </dl>
+  </aside>
 </section>
 
-<main class="page">
-    <div class="center">
-        <!-- Optional: small intro line under banner -->
-        <p style="color: var(--muted); max-width: 70ch; margin: 0 0 18px;">
-            I research human–swarm teaming and multi‑agent AI, focusing on coordination
-            under uncertainty, interactive autonomy, trust & workload measurement, language‑
-            based human–robot interaction, and mission‑critical applications.
-        </p>
-
-        <section>
-            <div id="gallery" class="gallery gallery-2" aria-label="Papers gallery"></div>
-
-            <div class="loadmore">
-                <button id="loadMoreBtn" class="btn btn-ghost" type="button">Load more</button>
-            </div>
-        </section>
-
+<section id="research" class="section">
+  <div class="wrap">
+    <header class="section-head">
+      <h2>What I work on</h2>
+      <p>My work sits where multi-agent AI meets human factors. I enjoy collaborating across disciplines, and much of my research has applications in high-impact, safety- and mission-critical domains, including defence.</p>
+    </header>
+    <div class="themes">
+      <div class="theme">
+        <h3>Human–swarm teaming</h3>
+        <p>Interfaces that let a single operator task and monitor a team of drones in high-stakes settings, and studies of how trust, workload and data quality shape what they do.</p>
+        <p class="theme-links"><a href="#paper-aamas-demo">AAMAS demo</a> · <a href="#paper-visualisation-quality">Visualisation quality</a> · <a href="#paper-adaptive-workload">Workload and fNIRS</a></p>
+      </div>
+      <div class="theme">
+        <h3>Language and robots</h3>
+        <p>Using large language models so that people and robots can plan together in plain language, including multi-robot coordination with a human in the loop.</p>
+        <p class="theme-links"><a href="#paper-survey-language-robotics">Survey</a> · <a href="#paper-conversational-hil">Conversational coordination</a> · <a href="#paper-hmcf">HMCF</a></p>
+      </div>
+      <div class="theme">
+        <h3>Multi-agent AI</h3>
+        <p>Coordination under uncertainty: roles and specialisation in swarms, formal models that predict how a mission will go, and reinforcement learning guided by negotiation.</p>
+        <p class="theme-links"><a href="#paper-marlin">MARLIN</a> · <a href="#paper-successful-swarms-roman">Runtime verification</a> · <a href="#paper-user-study-predictive-modelling">Predictive modelling</a></p>
+      </div>
     </div>
-</main>
+  </div>
+</section>
 
-<div id="footerMount"></div>
-</body>
-</html>
+<section id="haris" class="section section-alt">
+  <div class="wrap feature">
+    <div class="feature-text">
+      <p class="eyebrow">Project</p>
+      <h2>HARIS</h2>
+      <p class="feature-sub">Human And Robot Interactive Swarm simulator</p>
+      <p>HARIS is an open simulator in which one operator commands a team of simulated drones and ground vehicles over a live map. Its flexible interfaces let researchers explore different interaction modalities and measure how each one shapes the operator's understanding, trust and performance.</p>
+      <p>I'm its lead developer. It has been the platform for seven published studies and demos, including 180 participants in our predictive-modelling studies, and won Best Demo at AAMAS 2023.</p>
+      <p>Project Moongazer is the next phase of HARIS development, bringing the platform to the browser with richer tools for supervising a swarm.</p>
+      <p class="actions">
+        <a class="btn btn-primary" href="{{ site.moongazer }}">Visit the HARIS site</a>
+        <a class="btn" href="{{ site.moongazer }}app/">Try the demo</a>
+      </p>
+    </div>
+    <figure class="feature-media">
+      <img src="{{ '/assets/img/haris/overview.webp' | relative_url }}" alt="The HARIS operator view: drones over a satellite map with a task panel" loading="lazy">
+      <figcaption>The HARIS operator view.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="publications" class="section">
+  <div class="wrap">
+    <header class="section-head">
+      <h2>Publications</h2>
+      <p>Selected papers first, then everything else I've co-authored, newest first. Where I've written a plain-language write-up, the title links to it.</p>
+    </header>
+    <div class="pub-controls" hidden>
+      <div class="chips" role="group" aria-label="Filter by topic">
+        <button class="chip is-active" type="button" data-cat="all" aria-pressed="true">All</button>
+        {%- for c in cats %}
+        <button class="chip" type="button" data-cat="{{ c }}" aria-pressed="false">{{ c }}</button>
+        {%- endfor %}
+      </div>
+      <div class="chips" role="group" aria-label="Sort">
+        <span class="muted">Sort by</span>
+        <button class="chip is-active" type="button" data-sort="selected" aria-pressed="true">Selected first</button>
+        <button class="chip" type="button" data-sort="year" aria-pressed="false">Year</button>
+        <button class="chip" type="button" data-sort="cites" aria-pressed="false">Citations</button>
+      </div>
+    </div>
+    <div class="pub-list" id="pubList">
+      {%- for pub in selected %}
+      {% include pub.html pub=pub %}
+      {%- endfor %}
+      {%- for pub in others %}
+      {% include pub.html pub=pub %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section section-alt">
+  <div class="wrap">
+    <header class="section-head"><h2>Experience</h2></header>
+    <ol class="timeline">
+      <li>
+        <p class="when">Nov 2026 – present</p>
+        <div>
+          <h3>Senior Research Assistant, Responsible AI UK</h3>
+          <p>An early postdoc at Responsible AI UK (RAi), working across several projects. More to come.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">Sep 2022 – present</p>
+        <div>
+          <h3>PhD candidate, University of Southampton</h3>
+          <p>PhD in the MINDS Centre for Doctoral Training, researching swarm robotics with a varied focus: the emergence of self-organisation, roles and specialism; human–swarm interaction; and distributed machine learning in the swarm context.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">Oct 2021 – Sep 2022</p>
+        <div>
+          <h3>Research Assistant in Human–Machine Teaming, UKRI Trustworthy Autonomous Systems Hub</h3>
+          <p>Spent most of the year developing the HARIS swarm simulator, which is now actively used to study human–swarm interaction. I also helped with experiment design and co-authored work on the topic.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">Aug – Sep 2020</p>
+        <div>
+          <h3>Research Intern, AWE</h3>
+          <p>Worked in the Arms Control Verification Research department on software tools that bring practical computational methods to existing verification techniques.</p>
+        </div>
+      </li>
+    </ol>
+    <div class="skills">
+      <h3>Core expertise</h3>
+      <ul class="tags">
+        <li>Human–swarm interaction</li><li>Trustworthy interfaces</li><li>Multi-agent AI</li>
+        <li>Simulation design</li><li>Human-in-the-loop evaluation</li><li>LLMs for human–robot interaction</li><li>Human factors engineering</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="wrap contact">
+    <div>
+      <h2>Get in touch</h2>
+      <p>I'm always happy to talk about new projects, research ideas or collaborations. Feel free to reach out.</p>
+    </div>
+    <div class="contact-card">
+      <p class="contact-email"><a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <button class="copy" type="button" data-copy="{{ site.email }}">Copy</button></p>
+      <ul class="contact-links">
+        <li><a href="{{ site.scholar }}">Google Scholar</a></li>
+        <li><a href="{{ site.github }}">GitHub</a></li>
+        <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
