@@ -18,11 +18,13 @@ Add an entry to `_data/publications.json`. Give it a unique `id`, which also bec
 
 ## Write a blog page for a paper
 
-Every paper has a page at `/papers/<paper-id>/`, written in `_papers/<paper-id>.md`. The paper's title and thumbnail on the home page link to it. `_papers/_TEMPLATE.md` lists every option. Each section only appears once it's filled in:
+Every paper has a page at `/papers/<paper-id>/`, written in `_papers/<paper-id>.md`. The paper's title and thumbnail on the home page link to it, and it gets a "Blog" tag. `_papers/_TEMPLATE.md` lists every option. Each section only appears once it's filled in:
 
 | Section | How |
 | --- | --- |
 | One-line takeaway under the title | `tldr:` |
+| Row of quick facts | `facts:`, each with `label:` and `value:` |
+| Highlighted note at the top | `notice:` |
 | Narrated intro with a player | `narration: assets/audio/<paper-id>.mp3` (1 to 3 min, mono mp3) and an optional `transcript:` |
 | Big video at the top | `video:` with a YouTube or Vimeo ID. Otherwise the paper's figure is shown |
 | Key findings | `findings:`, each with optional big `stat:` |

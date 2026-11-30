@@ -54,30 +54,6 @@
     "selected": 3
   },
   {
-    "id": "paper-hmcf",
-    "title": "HMCF: A human-in-the-loop multi-robot collaboration framework based on large language models",
-    "authors": [
-      "Li, Zhaoxing",
-      "Wu, Wenbo",
-      "Wang, Yue",
-      "Xu, Yanran",
-      "Hunt, William",
-      "Stein, Sebastian"
-    ],
-    "venue": "PRIMA 2025",
-    "year": 2025,
-    "type": "Conference",
-    "citations": 18,
-    "categories": [
-      "LLM",
-      "Multi-Robot/Agent"
-    ],
-    "pdf": "https://arxiv.org/pdf/2505.00820",
-    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:Zph67rFs4hoC",
-    "image": "assets/img/pubs/paper-hmcf.png",
-    "thumb": "assets/img/pubs/thumb/paper-hmcf.webp"
-  },
-  {
     "id": "paper-survey-language-robotics",
     "title": "A survey of language-based communication in robotics",
     "authors": [
@@ -195,7 +171,7 @@
       "Human Factors",
       "HARIS Simulator"
     ],
-    "pdf": "https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B978044315988600008X",
+    "pdf": "https://www.sciencedirect.com/science/chapter/edited-volume/pii/B978044315988600008X",
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5HQ0KaMAAAAJ&citation_for_view=5HQ0KaMAAAAJ:qjMakFHDy7sC",
     "image": "assets/img/pubs/paper-digital-twin.png",
     "thumb": "assets/img/pubs/thumb/paper-digital-twin.webp"

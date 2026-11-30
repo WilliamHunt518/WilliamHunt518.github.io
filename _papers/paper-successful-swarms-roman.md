@@ -1,6 +1,10 @@
 ---
 layout: paper
 pub: paper-successful-swarms-roman
+notice: >-
+  This work is covered in more depth in our later journal paper,
+  [A user study evaluation of predictive formal modelling at runtime in human-swarm interaction](/papers/paper-user-study-predictive-modelling/) (ACM THRI, 2025),
+  which builds these predictions into HARIS and tests them with 180 people.
 tldr: >-
   Formal verification can tell a swarm operator, within a second, whether the swarm can still get the job done.
 findings:

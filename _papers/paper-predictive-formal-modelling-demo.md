@@ -2,25 +2,35 @@
 layout: paper
 pub: paper-predictive-formal-modelling-demo
 tldr: >-
-  Telling a swarm operator when their mission will finish, using a formal model that runs alongside it, helps them complete more tasks in less time.
+  A live estimate of when a swarm's mission will finish helped operators complete more deliveries in less time, without adding to their workload.
 image: assets/papers/paper-predictive-formal-modelling-demo/interface.webp
-image_caption: HARIS with the prediction (top right), the estimated completion time for the current number of drones.
+image_caption: HARIS with the prediction in the top right, showing the estimated time to finish with the current number of drones.
+notice: >-
+  This was our first study of predictions at runtime. The full version, with 180 participants and a comparison against a random prediction, is in
+  [our 2025 THRI journal paper](/papers/paper-user-study-predictive-modelling/).
+facts:
+  - label: Participants
+    value: "60"
+  - label: Task
+    value: Drone parcel delivery
+  - label: Platform
+    value: HARIS
 findings:
-  - stat: "60"
-    text: participants, each running a drone delivery mission with and without the prediction.
   - stat: "314 s vs 329 s"
-    text: average time to finish, with and without the prediction. People also completed significantly more deliveries.
+    text: average time to finish with and without the prediction. People also completed significantly more deliveries.
   - text: No change in workload or usability.
 ---
 
-This short paper was our first study of predictive formal modelling at runtime. The full version, with 180 participants, is in [our THRI journal paper]({{ '/papers/paper-user-study-predictive-modelling/' | relative_url }}).
+## The question
+
+A swarm operator constantly has to judge whether they have enough drones to finish the job. Too few and the mission fails. Too many and it costs more than it should. We wanted to know whether giving them a prediction, worked out by a formal model of the swarm as the mission runs, would help.
 
 ## What we did
 
-Participants ran a parcel delivery mission in HARIS with a fixed time and budget, adding or removing drones as they went. In one condition, a formal model of the mission showed them the estimated completion time for the number of drones they had. In the other, they had to judge it themselves.
+Each of 60 participants ran a parcel delivery mission in HARIS twice: once with an estimate of the time to finish, and once without. They had a fixed time and budget, and could add or remove drones at any point.
 
 ## What we found
 
-{% include figure.html src="assets/papers/paper-predictive-formal-modelling-demo/tasks-completed.webp" src2="assets/papers/paper-predictive-formal-modelling-demo/drones-used.webp" caption="Deliveries completed (left) and drones deployed (right) over the mission. Without the prediction, people added drones late." wide=true %}
+{% include figure.html src="assets/papers/paper-predictive-formal-modelling-demo/tasks-completed.webp" src2="assets/papers/paper-predictive-formal-modelling-demo/drones-used.webp" caption="Deliveries completed (left) and drones deployed (right) over the mission. Without the prediction, people added drones late." %}
 
-With the prediction, people finished faster and completed more deliveries, and their workload didn't go up. Without it, people started with the fewest drones and finished with the most, which suggests they realised late that they were behind.
+With the prediction, people finished faster and completed more deliveries. Their workload didn't go up, and they rated the system just as usable. Without it, people started with the fewest drones and finished with the most, which suggests they only realised late that they were falling behind.

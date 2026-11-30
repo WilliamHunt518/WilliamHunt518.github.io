@@ -9,6 +9,17 @@ pub: paper-aamas-demo          # must match an "id" in _data/publications.json (
 tldr: >-
   Operators can supervise a whole swarm when ...
 
+# A row of quick facts under the title.
+# facts:
+#   - label: Participants
+#     value: "120"
+#   - label: Platform
+#     value: HARIS
+
+# A highlighted note at the top, e.g. to point to a newer paper. Markdown links work.
+# notice: >-
+#   This work is covered in more depth in [our journal paper](/papers/paper-id/).
+
 # Narrated intro at the top of the page. Record 1 to 3 minutes, export as .mp3 (mono, 64 to 96 kbps is plenty),
 # and put it in assets/audio/<paper-id>.mp3.
 # narration: assets/audio/paper-aamas-demo.mp3
