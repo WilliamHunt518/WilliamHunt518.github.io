@@ -80,8 +80,15 @@ layout: default
 
   {%- if pub %}
   <footer class="paper-foot wrap paper-col">
+    {%- assign full = pub.pdf | default: pub.scholar %}
+    {%- if full and full != "" %}
+    <section class="read-full">
+      <h2>Read the paper</h2>
+      <p>Read the full paper here: <a href="{{ full }}">{{ pub.title }}</a>{% if pub.venue %}, {{ pub.venue }}{% endif %}.</p>
+    </section>
+    {%- endif %}
     <section id="cite" class="cite">
-      <h2>Cite this paper</h2>
+      <h2>Cite this work</h2>
       {%- if page.bibtex %}{% assign bib = page.bibtex | strip %}{% else %}{% capture bib %}{% include bibtex.html pub=pub %}{% endcapture %}{% assign bib = bib | strip %}{% endif %}
       <div class="cite-box">
         <button class="copy" type="button" data-copy="{{ bib | escape }}">Copy BibTeX</button>

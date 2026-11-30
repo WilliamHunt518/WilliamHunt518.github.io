@@ -227,3 +227,5 @@ figure{margin:0}
 .notice{margin-top:28px;padding:14px 18px;background:var(--paper-2);border-left:3px solid var(--accent);border-radius:4px;font-size:16px;color:var(--ink-2)}
 .notice p+p{margin-top:8px}
 .badge-blog{background:transparent;color:var(--accent);border:1px solid var(--accent);padding:3px 5px 2px}
+.read-full{margin-bottom:48px}
+.read-full p{font:400 18px/1.6 var(--serif);color:var(--ink-2)}
