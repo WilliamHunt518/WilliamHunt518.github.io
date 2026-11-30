@@ -9,6 +9,8 @@
     {%- if pub.summary %}<p class="pub-summary">{{ pub.summary }}</p>{% endif %}
     <p class="pub-links">
       {%- if post %}<a class="link-strong" href="{{ post.url | relative_url }}">Read the write-up</a>{% endif -%}
+      {%- assign demo = site.data.haris_demos[pub.id] -%}
+      {%- if demo.url and demo.url != "" %}<a href="{{ demo.url }}">HARIS demo</a>{% endif -%}
       {%- if pub.pdf and pub.pdf != "" %}<a href="{{ pub.pdf }}">PDF</a>{% endif -%}
       <a href="{% if pub.scholar and pub.scholar != '' %}{{ pub.scholar }}{% else %}https://scholar.google.com/scholar?q={{ pub.title | url_encode }}{% endif %}">Scholar</a>
       {%- if pub.citations > 0 %}<span class="muted">{{ pub.citations }} citations</span>{% endif -%}
