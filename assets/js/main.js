@@ -62,3 +62,16 @@ document.querySelectorAll("[data-copy]").forEach((btn) => {
     } catch (e) { /* clipboard unavailable; the address is visible anyway */ }
   });
 });
+
+// Click-to-load videos on paper pages (YouTube/Vimeo load nothing until played)
+document.querySelectorAll(".lite-video").forEach((box) => {
+  box.addEventListener("click", () => {
+    const f = document.createElement("iframe");
+    f.src = box.dataset.embed;
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    f.title = box.querySelector(".play")?.getAttribute("aria-label") || "Video";
+    box.replaceChildren(f);
+    box.classList.remove("lite-video");
+  }, { once: true });
+});

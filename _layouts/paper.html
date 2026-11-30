@@ -1,25 +1,106 @@
 ---
 layout: default
 ---
+{%- comment -%}
+  One blog-style page per paper. Everything below is optional except `pub:`:
+  sections only appear when their front matter is filled in. See _papers/_TEMPLATE.md.
+{%- endcomment -%}
 {%- assign pub = site.data.publications | where: "id", page.pub | first -%}
-<article class="paper wrap narrow">
-  <p class="eyebrow"><a href="{{ '/#publications' | relative_url }}">← All publications</a></p>
-  {%- if pub %}
-  <p class="pub-venue"><span>{{ pub.year }}</span> {{ pub.venue }}{% if pub.type %} · {{ pub.type }}{% endif %}</p>
+{%- assign title = page.headline | default: pub.title | default: page.title -%}
+<article class="paper">
+  <header class="paper-head wrap narrow">
+    <p class="eyebrow"><a href="{{ '/#publications' | relative_url }}">← All publications</a></p>
+    {%- if pub %}
+    <p class="pub-venue"><span>{{ pub.year }}</span> {{ pub.venue }}{% if pub.type %} · {{ pub.type }}{% endif %}</p>
+    {%- endif %}
+    <h1 class="paper-title">{{ title }}</h1>
+    {%- if page.tldr %}
+    <p class="paper-dek">{{ page.tldr }}</p>
+    {%- endif %}
+    {%- if pub %}
+    <p class="pub-authors">{% include authors.html authors=pub.authors %}</p>
+    <p class="pub-links paper-links">
+      {%- if pub.pdf and pub.pdf != "" %}<a class="link-strong" href="{{ pub.pdf }}">Read the paper (PDF)</a>{% endif -%}
+      {%- if page.video %}<a href="#video">Watch the video</a>{% endif -%}
+      {%- for l in page.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor -%}
+      <a href="{% if pub.scholar and pub.scholar != '' %}{{ pub.scholar }}{% else %}https://scholar.google.com/scholar?q={{ pub.title | url_encode }}{% endif %}">Google Scholar</a>
+      <a href="#cite">Cite</a>
+    </p>
+    {%- endif %}
+
+    {%- if page.narration %}
+    <div class="narration">
+      {%- if site.headshot and site.headshot != "" %}<img class="narration-face" src="{{ site.headshot | relative_url }}" alt="" width="56" height="56">{% endif %}
+      <div class="narration-body">
+        <p class="narration-label">Listen{% if page.narration_length %} · {{ page.narration_length }}{% endif %}</p>
+        <p class="narration-title">{{ page.narration_title | default: "William explains this paper" }}</p>
+        <audio controls preload="none" src="{{ page.narration | relative_url }}"></audio>
+        {%- if page.transcript %}
+        <details class="transcript"><summary>Read the transcript</summary><div>{{ page.transcript | markdownify }}</div></details>
+        {%- endif %}
+      </div>
+    </div>
+    {%- endif %}
+  </header>
+
+  {%- comment -%} The big media slot: a video if there is one, otherwise the paper's figure. {%- endcomment -%}
+  <div class="paper-hero wrap" id="video">
+    {%- if page.video %}
+    {% include video.html youtube=page.video.youtube vimeo=page.video.vimeo src=page.video.src poster=page.video.poster caption=page.video.caption title=title %}
+    {%- else %}
+    {%- assign hero = page.image | default: pub.image %}
+    {%- if hero and hero != "" %}
+    {% include figure.html src=hero alt=page.image_alt caption=page.image_caption %}
+    {%- endif %}
+    {%- endif %}
+  </div>
+
+  {%- if page.findings %}
+  <section class="findings wrap narrow" aria-labelledby="findings-h">
+    <h2 id="findings-h" class="findings-h">Key findings</h2>
+    <ol>
+      {%- for f in page.findings %}
+      <li>{% if f.stat %}<b class="finding-stat">{{ f.stat }}</b>{% endif %}<span>{{ f.text | default: f | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+      {%- endfor %}
+    </ol>
+  </section>
   {%- endif %}
-  <h1 class="paper-title">{{ page.headline | default: pub.title | default: page.title }}</h1>
-  {%- if pub %}
-  <p class="pub-authors">{% include authors.html authors=pub.authors %}</p>
-  <p class="pub-links">
-    {%- if pub.pdf and pub.pdf != "" %}<a class="link-strong" href="{{ pub.pdf }}">Read the paper (PDF)</a>{% endif -%}
-    <a href="{% if pub.scholar and pub.scholar != '' %}{{ pub.scholar }}{% else %}https://scholar.google.com/scholar?q={{ pub.title | url_encode }}{% endif %}">Google Scholar</a>
-  </p>
-  {%- endif %}
-  {%- assign hero = page.image | default: pub.image %}
-  {%- if hero %}
-  <figure class="paper-figure"><img src="{{ hero | relative_url }}" alt="{{ page.image_alt | default: 'Figure from the paper' }}"></figure>
-  {%- endif %}
-  <div class="prose">
+
+  <div class="prose wrap narrow">
 {{ content }}
   </div>
+
+  {%- if pub %}
+  <footer class="paper-foot wrap narrow">
+    <section id="cite" class="cite">
+      <h2>Cite this paper</h2>
+      {%- if page.bibtex %}{% assign bib = page.bibtex | strip %}{% else %}{% capture bib %}{% include bibtex.html pub=pub %}{% endcapture %}{% assign bib = bib | strip %}{% endif %}
+      <div class="cite-box">
+        <button class="copy" type="button" data-copy="{{ bib | escape }}">Copy BibTeX</button>
+        <pre><code>{{ bib | escape }}</code></pre>
+      </div>
+    </section>
+
+    {%- comment -%} Up to three other write-ups that share a research theme. {%- endcomment -%}
+    {%- assign shown = 0 -%}
+    {%- capture related -%}
+      {%- for p in site.papers -%}
+        {%- if p.pub == page.pub or shown >= 3 -%}{%- continue -%}{%- endif -%}
+        {%- assign other = site.data.publications | where: "id", p.pub | first -%}
+        {%- assign hit = false -%}
+        {%- for c in other.categories -%}{%- if pub.categories contains c -%}{%- assign hit = true -%}{%- endif -%}{%- endfor -%}
+        {%- if hit -%}
+        {%- assign shown = shown | plus: 1 -%}
+        <li><a href="{{ p.url | relative_url }}"><span class="pub-venue"><span>{{ other.year }}</span> {{ other.venue }}</span><span class="related-title">{{ p.headline | default: other.title }}</span></a></li>
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endcapture -%}
+    {%- if shown > 0 %}
+    <section class="related">
+      <h2>Related work</h2>
+      <ul>{{ related }}</ul>
+    </section>
+    {%- endif %}
+  </footer>
+  {%- endif %}
 </article>

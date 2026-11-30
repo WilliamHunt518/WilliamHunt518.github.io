@@ -1,0 +1,15 @@
+{%- comment -%}
+  A figure or graph with a caption:
+    {% include figure.html src="assets/papers/paper-marlin/results.png" caption="Fig. 3. ..." %}
+  Add wide=true to let it run wider than the text (good for big results plots),
+  and src2= / caption2= to put two images side by side.
+{%- endcomment -%}
+<figure class="media-figure{% if include.wide %} is-wide{% endif %}{% if include.src2 %} is-pair{% endif %}">
+  <div class="figure-imgs">
+    <a href="{{ include.src | relative_url }}"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.caption | markdownify | strip_html | strip | escape }}" loading="lazy"></a>
+    {%- if include.src2 %}
+    <a href="{{ include.src2 | relative_url }}"><img src="{{ include.src2 | relative_url }}" alt="{{ include.alt2 | default: include.caption2 | markdownify | strip_html | strip | escape }}" loading="lazy"></a>
+    {%- endif %}
+  </div>
+  {%- if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}
+</figure>
