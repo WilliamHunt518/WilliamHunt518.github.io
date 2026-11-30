@@ -8,7 +8,7 @@ layout: default
 {%- assign pub = site.data.publications | where: "id", page.pub | first -%}
 {%- assign title = page.headline | default: pub.title | default: page.title -%}
 <article class="paper">
-  <header class="paper-head wrap narrow">
+  <header class="paper-head wrap paper-col">
     <p class="eyebrow"><a href="{{ '/#publications' | relative_url }}">← All publications</a></p>
     {%- if pub %}
     <p class="pub-venue"><span>{{ pub.year }}</span> {{ pub.venue }}{% if pub.type %} · {{ pub.type }}{% endif %}</p>
@@ -27,6 +27,14 @@ layout: default
       <a href="#cite">Cite</a>
     </p>
     {%- endif %}
+    {%- if page.facts %}
+    <dl class="paper-facts">
+      {%- for f in page.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.value | markdownify | remove: '<p>' | remove: '</p>' }}</dd></div>{% endfor %}
+    </dl>
+    {%- endif %}
+    {%- if page.notice %}
+    <div class="notice">{{ page.notice | markdownify }}</div>
+    {%- endif %}
 
     {%- if page.narration %}
     <div class="narration">
@@ -44,7 +52,7 @@ layout: default
   </header>
 
   {%- comment -%} The big media slot: a video if there is one, otherwise the paper's figure. {%- endcomment -%}
-  <div class="paper-hero wrap" id="video">
+  <div class="paper-hero wrap paper-col" id="video">
     {%- if page.video %}
     {% include video.html youtube=page.video.youtube vimeo=page.video.vimeo src=page.video.src poster=page.video.poster caption=page.video.caption title=title %}
     {%- else %}
@@ -56,7 +64,7 @@ layout: default
   </div>
 
   {%- if page.findings %}
-  <section class="findings wrap narrow" aria-labelledby="findings-h">
+  <section class="findings wrap paper-col" aria-labelledby="findings-h">
     <h2 id="findings-h" class="findings-h">Key findings</h2>
     <ol>
       {%- for f in page.findings %}
@@ -66,12 +74,12 @@ layout: default
   </section>
   {%- endif %}
 
-  <div class="prose wrap narrow">
+  <div class="prose wrap paper-col">
 {{ content }}
   </div>
 
   {%- if pub %}
-  <footer class="paper-foot wrap narrow">
+  <footer class="paper-foot wrap paper-col">
     <section id="cite" class="cite">
       <h2>Cite this paper</h2>
       {%- if page.bibtex %}{% assign bib = page.bibtex | strip %}{% else %}{% capture bib %}{% include bibtex.html pub=pub %}{% endcapture %}{% assign bib = bib | strip %}{% endif %}
