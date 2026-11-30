@@ -19,6 +19,8 @@ Language models have arrived in robotics fast, and the work is spread across man
 
 We surveyed the field and sorted each piece of work by where language enters the system: a person giving a robot a task, a robot informing a person, robots talking to each other, or a robot reasoning with itself. For each, we cover the applications, what works, and the limits.
 
+{% include figure.html src="assets/papers/paper-survey-language-robotics/overview.webp" caption="**How the survey is organised**, by direction of communication, with the advantages, applications and open challenges." %}
+
 ## Why it matters
 
 Most work so far is about one person instructing one robot. Teams of several people and several robots, which is where my own research sits, are much less explored.
