@@ -1,0 +1,33 @@
+# Links from each paper page to its demo on the HARIS site (Project Moongazer).
+#
+# When the HARIS site has a demo for a paper, paste its full URL into `url`.
+# The paper page then shows a button, and the paper's entry on the home page gets a "HARIS demo" link.
+# Leave `url` empty to hide them.
+#
+# kind: "recording" while the demo is a recorded walkthrough,
+#       "playable" once visitors can run the scenario themselves. This only changes the button's wording.
+
+paper-swarm-size-workload:
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-swarm-size-workload/"
+  kind: recording
+paper-user-study-predictive-modelling:
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-user-study-predictive-modelling/"
+  kind: recording
+paper-predictive-formal-modelling-demo:
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-predictive-formal-modelling-demo/"
+  kind: recording
+paper-visualisation-quality:
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-visualisation-quality/"
+  kind: recording
+paper-aamas-demo:
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-aamas-demo/"
+  kind: recording
+paper-adaptive-workload:
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-adaptive-workload/"
+  kind: recording
+paper-digital-twin:
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-digital-twin/"
+  kind: recording
+paper-successful-swarms-roman:
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-successful-swarms-roman/"
+  kind: recording

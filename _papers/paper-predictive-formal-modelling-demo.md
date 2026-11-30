@@ -3,11 +3,12 @@ layout: paper
 pub: paper-predictive-formal-modelling-demo
 summary: >-
   A live prediction of when a swarm's mission will finish helped operators complete more deliveries in less time, without adding to their workload.
-image: assets/papers/paper-predictive-formal-modelling-demo/interface.webp
-image_caption: HARIS with the prediction in the top right, showing the estimated time to finish with the current number of drones.
 notice: >-
   This was our first study of this idea. The full version, with 180 users, is in
   [our 2025 THRI journal paper](/papers/paper-user-study-predictive-modelling/).
+video:
+  clip: paper-user-study-predictive-modelling-with-prediction
+  caption: The delivery mission with the prediction on, at 4x speed. The operator adds drones as soon as the estimate shows the mission running late.
 ---
 
 This work investigated whether showing swarm operators a prediction of how their mission will end helps them decide how many drones to use.

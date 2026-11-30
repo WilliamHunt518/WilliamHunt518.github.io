@@ -2,10 +2,17 @@
   A video, for use in a paper page's front matter or anywhere in a write-up:
     {% include video.html youtube="dQw4w9WgXcQ" caption="What the operator sees" %}
     {% include video.html vimeo="123456789" caption="..." %}
-    {% include video.html src="assets/video/clip.mp4" caption="..." %}    short silent loops only (keep under ~10 MB)
+    {% include video.html clip="paper-aamas-demo-overview" caption="..." %}   a HARIS clip served from the HARIS site
+    {% include video.html src="assets/video/clip.mp4" loop=true caption="..." %}   a short silent loop in this repo (under ~10 MB)
   YouTube and Vimeo load only when clicked, so pages stay fast and nothing is tracked until then.
 {%- endcomment -%}
 {%- assign cap = include.caption -%}
+{%- assign vsrc = include.src | relative_url -%}
+{%- assign vposter = include.poster | relative_url -%}
+{%- if include.clip -%}
+  {%- assign vsrc = site.haris_media | append: include.clip | append: ".mp4" -%}
+  {%- assign vposter = site.haris_media | append: include.clip | append: "-poster.webp" -%}
+{%- endif -%}
 <figure class="media-figure">
   {%- if include.youtube %}
   <div class="video-frame lite-video" data-embed="https://www.youtube-nocookie.com/embed/{{ include.youtube }}?autoplay=1&rel=0">
@@ -19,9 +26,13 @@
     <button type="button" class="play" aria-label="Play video{% if include.title %}: {{ include.title | escape }}{% endif %}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
     <noscript><a href="https://vimeo.com/{{ include.vimeo }}">Watch on Vimeo</a></noscript>
   </div>
-  {%- elsif include.src %}
+  {%- elsif include.src or include.clip %}
   <div class="video-frame">
-    <video src="{{ include.src | relative_url }}"{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %} autoplay muted loop playsinline controls preload="metadata"></video>
+    {%- if include.loop %}
+    <video src="{{ vsrc }}"{% if include.poster %} poster="{{ vposter }}"{% endif %} autoplay muted loop playsinline preload="metadata"></video>
+    {%- else %}
+    <video src="{{ vsrc }}"{% if include.poster or include.clip %} poster="{{ vposter }}"{% endif %} controls muted playsinline preload="none"></video>
+    {%- endif %}
   </div>
   {%- endif %}
   {%- if cap %}<figcaption>{{ cap | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}

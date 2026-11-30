@@ -7,6 +7,9 @@ layout: default
 {%- endcomment -%}
 {%- assign pub = site.data.publications | where: "id", page.pub | first -%}
 {%- assign title = page.headline | default: pub.title | default: page.title -%}
+{%- assign demo = site.data.haris_demos[page.pub] -%}
+{%- assign demo_url = page.haris_demo | default: demo.url -%}
+{%- if demo.kind == "playable" %}{% assign demo_label = "Play it in HARIS" %}{% else %}{% assign demo_label = "Watch it in HARIS" %}{% endif -%}
 <article class="paper">
   <header class="paper-head wrap paper-col">
     <p class="eyebrow"><a href="{{ '/#publications' | relative_url }}">← All publications</a></p>
@@ -19,6 +22,9 @@ layout: default
     {%- endif %}
     {%- if pub %}
     <p class="pub-authors">{% include authors.html authors=pub.authors %}</p>
+    {%- if demo_url and demo_url != "" %}
+    <p class="demo-cta"><a class="btn btn-primary" href="{{ demo_url }}">{{ demo_label }} →</a></p>
+    {%- endif %}
     <p class="pub-links paper-links">
       {%- if pub.pdf and pub.pdf != "" %}<a class="link-strong" href="{{ pub.pdf }}">Read the paper (PDF)</a>{% endif -%}
       {%- if page.video %}<a href="#video">Watch the video</a>{% endif -%}
@@ -54,7 +60,7 @@ layout: default
   {%- comment -%} The big media slot: a video if there is one, otherwise the paper's figure. {%- endcomment -%}
   <div class="paper-hero wrap paper-col" id="video">
     {%- if page.video %}
-    {% include video.html youtube=page.video.youtube vimeo=page.video.vimeo src=page.video.src poster=page.video.poster caption=page.video.caption title=title %}
+    {% include video.html youtube=page.video.youtube vimeo=page.video.vimeo clip=page.video.clip src=page.video.src poster=page.video.poster loop=page.video.loop caption=page.video.caption title=title %}
     {%- else %}
     {%- assign hero = page.image | default: pub.image %}
     {%- if hero and hero != "" %}
@@ -81,6 +87,13 @@ layout: default
   {%- if pub %}
   <footer class="paper-foot wrap paper-col">
     {%- assign full = pub.pdf | default: pub.scholar %}
+    {%- if demo_url and demo_url != "" %}
+    <section class="demo-card">
+      <h2>See it in HARIS</h2>
+      <p>{% if demo.kind == "playable" %}Run this study's scenario yourself in HARIS, our human-swarm simulator.{% else %}Watch this study's scenario running in HARIS, our human-swarm simulator.{% endif %}</p>
+      <p><a class="btn btn-primary" href="{{ demo_url }}">{{ demo_label }} →</a></p>
+    </section>
+    {%- endif %}
     {%- if full and full != "" %}
     <section class="read-full">
       <h2>Read the paper</h2>

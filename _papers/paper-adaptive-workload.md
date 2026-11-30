@@ -3,8 +3,9 @@ layout: paper
 pub: paper-adaptive-workload
 summary: >-
   A first step towards swarm interfaces that adapt to the operator's workload: an adjustable heatmap view, and early work on measuring workload with fNIRS.
-image: assets/papers/paper-adaptive-workload/heatmap.webp
-image_caption: The HARIS heatmap view, which groups drones and tasks into areas. The slider sets how much detail is shown.
+video:
+  clip: paper-adaptive-workload-heatmap
+  caption: As the operator raises the workload slider, the map switches from individual drones to the heatmap view, and back again as it drops. Shown at 2x speed.
 ---
 
 This work investigated how a swarm interface could adapt to the operator's workload. There are many suggested ways to present information on a swarm interface, and it has been suggested that this should be adaptive or adaptable: operators should be able to adjust it based on their workload, or it could even adjust itself.

@@ -28,6 +28,7 @@ Every paper has a page at `/papers/<paper-id>/`, written in `_papers/<paper-id>.
 | Big video at the top | `video:` with a YouTube or Vimeo ID. Otherwise the paper's figure is shown |
 | Figures and graphs in the text | `{% include figure.html src="assets/papers/<paper-id>/fig.png" caption="..." %}` |
 | Videos in the text | `{% include video.html youtube="ID" caption="..." %}` |
+| Button to the paper's HARIS demo | Paste the demo's URL into `_data/haris_demos.yml` |
 | Paper link and citation at the end | Automatic, from `_data/publications.json`. Paste your own BibTeX as `bibtex:` to override |
 
 **Keep big files off GitHub.** GitHub Pages limits each file to 100 MB and the whole site to about 1 GB. Put videos on YouTube (Unlisted is fine) or Vimeo and embed them by ID. Images, graphs and narration audio are small and can live in the repo. A short silent loop under about 10 MB can go in `assets/video/` with `{% include video.html src="..." %}`.
