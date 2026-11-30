@@ -1,0 +1,35 @@
+{%- comment -%} Builds a BibTeX entry from a publications.json entry. A paper page can override it with `bibtex:`. {%- endcomment -%}
+{%- assign p = include.pub -%}
+{%- assign first = p.authors | first | split: ", " | first | downcase | replace: " ", "" -%}
+{%- assign word = p.title | split: " " | first | downcase | replace: ":", "" | replace: ",", "" -%}
+{%- assign kind = p.type | downcase -%}
+{%- capture names -%}{%- for a in p.authors -%}{{ a }}{% unless forloop.last %} and {% endunless %}{%- endfor -%}{%- endcapture -%}
+{%- if kind contains "journal" -%}
+@article{ {{- first }}{{ p.year }}{{ word }},
+  title   = { {{- p.title -}} },
+  author  = { {{- names -}} },
+  journal = { {{- p.venue -}} },
+  year    = { {{- p.year -}} }
+}
+{%- elsif kind contains "chapter" -%}
+@incollection{ {{- first }}{{ p.year }}{{ word }},
+  title     = { {{- p.title -}} },
+  author    = { {{- names -}} },
+  booktitle = { {{- p.venue -}} },
+  year      = { {{- p.year -}} }
+}
+{%- elsif kind contains "preprint" -%}
+@misc{ {{- first }}{{ p.year }}{{ word }},
+  title  = { {{- p.title -}} },
+  author = { {{- names -}} },
+  note   = { {{- p.venue -}} },
+  year   = { {{- p.year -}} }
+}
+{%- else -%}
+@inproceedings{ {{- first }}{{ p.year }}{{ word }},
+  title     = { {{- p.title -}} },
+  author    = { {{- names -}} },
+  booktitle = { {{- p.venue -}} },
+  year      = { {{- p.year -}} }
+}
+{%- endif -%}
