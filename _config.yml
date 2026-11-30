@@ -13,6 +13,8 @@ github: https://github.com/WilliamHunt518
 linkedin: https://www.linkedin.com/in/william-hunt-905a51151/
 scholar: https://scholar.google.com/citations?user=5HQ0KaMAAAAJ
 moongazer: https://williamhunt518.github.io/haris-moongazer/
+# Where the HARIS study clips live (on the HARIS site). Used by {% include video.html clip="..." %}.
+haris_media: https://williamhunt518.github.io/haris-moongazer/demos/media/
 
 # Citation count shown in the hero. Leave empty to add up the counts in _data/publications.json.
 citations: ""

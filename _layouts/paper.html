@@ -60,7 +60,7 @@ layout: default
   {%- comment -%} The big media slot: a video if there is one, otherwise the paper's figure. {%- endcomment -%}
   <div class="paper-hero wrap paper-col" id="video">
     {%- if page.video %}
-    {% include video.html youtube=page.video.youtube vimeo=page.video.vimeo src=page.video.src poster=page.video.poster caption=page.video.caption title=title %}
+    {% include video.html youtube=page.video.youtube vimeo=page.video.vimeo clip=page.video.clip src=page.video.src poster=page.video.poster loop=page.video.loop caption=page.video.caption title=title %}
     {%- else %}
     {%- assign hero = page.image | default: pub.image %}
     {%- if hero and hero != "" %}

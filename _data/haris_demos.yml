@@ -8,26 +8,26 @@
 #       "playable" once visitors can run the scenario themselves. This only changes the button's wording.
 
 paper-swarm-size-workload:
-  url: ""
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-swarm-size-workload/"
   kind: recording
 paper-user-study-predictive-modelling:
-  url: ""
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-user-study-predictive-modelling/"
   kind: recording
 paper-predictive-formal-modelling-demo:
-  url: ""
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-predictive-formal-modelling-demo/"
   kind: recording
 paper-visualisation-quality:
-  url: ""
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-visualisation-quality/"
   kind: recording
 paper-aamas-demo:
-  url: ""
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-aamas-demo/"
   kind: recording
 paper-adaptive-workload:
-  url: ""
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-adaptive-workload/"
   kind: recording
 paper-digital-twin:
-  url: ""
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-digital-twin/"
   kind: recording
 paper-successful-swarms-roman:
-  url: ""
+  url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-successful-swarms-roman/"
   kind: recording
