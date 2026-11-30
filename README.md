@@ -22,15 +22,13 @@ Every paper has a page at `/papers/<paper-id>/`, written in `_papers/<paper-id>.
 
 | Section | How |
 | --- | --- |
-| One-line takeaway under the title | `tldr:` |
-| Row of quick facts | `facts:`, each with `label:` and `value:` |
+| Link-preview sentence | `summary:` |
 | Highlighted note at the top | `notice:` |
 | Narrated intro with a player | `narration: assets/audio/<paper-id>.mp3` (1 to 3 min, mono mp3) and an optional `transcript:` |
 | Big video at the top | `video:` with a YouTube or Vimeo ID. Otherwise the paper's figure is shown |
-| Key findings | `findings:`, each with optional big `stat:` |
 | Figures and graphs in the text | `{% include figure.html src="assets/papers/<paper-id>/fig.png" caption="..." %}` |
 | Videos in the text | `{% include video.html youtube="ID" caption="..." %}` |
-| Citation | Generated from `_data/publications.json`, or paste your own as `bibtex:` |
+| Paper link and citation at the end | Automatic, from `_data/publications.json`. Paste your own BibTeX as `bibtex:` to override |
 
 **Keep big files off GitHub.** GitHub Pages limits each file to 100 MB and the whole site to about 1 GB. Put videos on YouTube (Unlisted is fine) or Vimeo and embed them by ID. Images, graphs and narration audio are small and can live in the repo. A short silent loop under about 10 MB can go in `assets/video/` with `{% include video.html src="..." %}`.
 

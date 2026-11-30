@@ -5,16 +5,9 @@
 layout: paper
 pub: paper-aamas-demo          # must match an "id" in _data/publications.json (title, authors, venue, PDF come from there)
 
-# One-sentence takeaway, shown big under the title and used for link previews.
-tldr: >-
+# One sentence used for link previews (LinkedIn, Slack, search results). Not shown on the page.
+summary: >-
   Operators can supervise a whole swarm when ...
-
-# A row of quick facts under the title.
-# facts:
-#   - label: Participants
-#     value: "120"
-#   - label: Platform
-#     value: HARIS
 
 # A highlighted note at the top, e.g. to point to a newer paper. Markdown links work.
 # notice: >-
@@ -36,12 +29,6 @@ tldr: >-
 # image: assets/papers/paper-aamas-demo/overview.png
 # image_caption: What the figure shows.
 
-# Key findings, shown as a numbered list. `stat` is optional and shown large.
-findings:
-  - stat: "32%"
-    text: lower workload when ...
-  - text: A finding without a headline number.
-
 # Extra buttons next to "Read the paper", e.g. code, slides, a dataset, a live demo.
 # links:
 #   - label: Code
@@ -52,19 +39,14 @@ findings:
 #   @inproceedings{...}
 ---
 
-Start with the problem in one or two sentences, for someone outside the field.
+This work investigated ...
 
-## What we did
+We built ... and tested it on N users.
 
-Put figures and graphs from the paper in assets/papers/<paper-id>/ and drop them in anywhere:
+{% include figure.html src="assets/papers/paper-aamas-demo/figure.png" caption="What the figure or graph shows." %}
 
-{% include figure.html src="assets/papers/paper-aamas-demo/figure.png" caption="**Figure 2.** What the graph shows." %}
+Our key findings were that while X did not change, Y went up. We also found that users generally ..., and that ... is a viable way to do Z.
 
-Add `wide=true` for a big results plot, or `src2=` to put two images side by side.
-Short clips can go inline too:
-
-{% include video.html youtube="dQw4w9WgXcQ" caption="The operator re-plans a route." %}
-
-## What we found
-
-## Why it matters
+<!-- The page ends automatically with "Read the full paper here" and the citation.
+     Figures: put them in assets/papers/<paper-id>/. Add src2= to show two side by side.
+     Videos: {% include video.html youtube="ID" caption="..." %} -->
