@@ -7,55 +7,29 @@ layout: default
 {%- assign total_cites = 0 -%}{%- for p in pubs -%}{%- assign total_cites = total_cites | plus: p.citations -%}{%- endfor -%}
 {%- assign cats = "" | split: "" -%}{%- for p in pubs -%}{%- assign cats = cats | concat: p.categories -%}{%- endfor -%}{%- assign cats = cats | uniq | sort -%}
 
-<section class="hero wrap">
-  <div class="hero-text">
-    <p class="eyebrow">Expert in human control of robot swarms</p>
-    <h1>William Hunt</h1>
-    <p class="lede">My research focuses on how a human can command and control a swarm of autonomous robots to solve high-stakes, real-world tasks.</p>
-    <p class="hero-note">I build systems for operators to understand, trust and manage AI agents and robots.</p>
-    <p class="actions">
-      <a class="btn btn-primary" href="mailto:{{ site.email }}">Email me</a>
-      {%- if site.cv != "" %}<a class="btn" href="{{ site.cv | relative_url }}">CV (PDF)</a>{% endif %}
-      <a class="btn" href="{{ site.scholar }}">Google Scholar</a>
-      <a class="btn" href="{{ site.github }}">GitHub</a>
-      <a class="btn" href="{{ site.linkedin }}">LinkedIn</a>
-    </p>
+<section class="ed-hero wrap">
+  <div class="text">
+    <p class="kick">Expert in human control of robot swarms</p>
+    <h1>William<br>Hunt</h1>
+    <p class="dek">I build systems for operators to understand, trust and manage AI agents and robots.</p>
   </div>
-  <aside class="hero-side">
-    {%- if site.headshot != "" %}
-    <img class="headshot" src="{{ site.headshot | relative_url }}" alt="William Hunt giving a talk" width="320" height="320">
-    {%- endif %}
-    <dl class="facts">
-      <div><dt>Best Demo</dt><dd>AAMAS 2023</dd></div>
-      <div><dt>{% if site.citations != "" %}{{ site.citations }}{% else %}{{ total_cites }}{% endif %} citations</dt><dd><a href="{{ site.scholar }}">On Google Scholar</a></dd></div>
-      <div><dt>Lead developer</dt><dd>HARIS swarm simulator</dd></div>
-    </dl>
-  </aside>
+  <figure>
+    <img src="{{ '/assets/img/portrait.jpg' | relative_url }}" alt="William Hunt" width="1000" height="1500">
+    <figcaption>Senior Research Assistant, Responsible AI UK. PhD candidate, University of Southampton.</figcaption>
+  </figure>
 </section>
 
-<section id="research" class="section">
+<section id="research" class="ed-cols">
   <div class="wrap">
-    <header class="section-head">
-      <h2>What I work on</h2>
-      <p>My work sits where multi-agent AI meets human factors. I enjoy collaborating across disciplines, and much of my research has applications in high-impact, safety- and mission-critical domains, including defence.</p>
-    </header>
-    <div class="themes">
-      <div class="theme">
-        <h3>Human–swarm teaming</h3>
-        <p>Interfaces that let a single operator task and monitor a team of drones in high-stakes settings, and studies of how trust, workload and data quality shape what they do.</p>
-        <p class="theme-links"><a href="#paper-aamas-demo">AAMAS demo</a> · <a href="#paper-visualisation-quality">Visualisation quality</a> · <a href="#paper-adaptive-workload">Workload and fNIRS</a></p>
-      </div>
-      <div class="theme">
-        <h3>Language and robots</h3>
-        <p>Using large language models so that people and robots can plan together in plain language, including multi-robot coordination with a human in the loop.</p>
-        <p class="theme-links"><a href="#paper-survey-language-robotics">Survey</a> · <a href="#paper-conversational-hil">Conversational coordination</a></p>
-      </div>
-      <div class="theme">
-        <h3>Multi-agent AI</h3>
-        <p>Coordination under uncertainty: roles and specialisation in swarms, formal models that predict how a mission will go, and reinforcement learning guided by negotiation.</p>
-        <p class="theme-links"><a href="#paper-marlin">MARLIN</a> · <a href="#paper-successful-swarms-roman">Runtime verification</a> · <a href="#paper-user-study-predictive-modelling">Predictive modelling</a></p>
-      </div>
-    </div>
+    <p>My research focuses on how humans command and control swarms of autonomous robots in high-stakes, real-world scenarios. My work sits where multi-agent AI meets human factors, and recognises the importance of building AI systems that keep humans in control. I enjoy collaborating across disciplines, and much of my research has applications in high-impact, safety- and mission-critical domains, especially defence.</p>
+    <h3>Human–swarm interaction</h3>
+    <p>Interfaces that let a single operator task and monitor a team of drones in high-stakes settings, and studies of how trust, workload and data quality shape what they do.</p>
+    <h3>Language and robots</h3>
+    <p>Using large language models so that people and robots can plan together in plain language, including multi-robot coordination with a human in the loop.</p>
+    <h3>Multi-agent AI</h3>
+    <p>Coordination under uncertainty: roles and specialisation in swarms, formal models that predict how a mission will go, and reinforcement learning guided by negotiation.</p>
+    <h3>Human–machine teaming</h3>
+    <p>Understanding how people behave towards AI systems, and how they can be designed to get the best out of both humans and AI.</p>
   </div>
 </section>
 
@@ -69,13 +43,13 @@ layout: default
       <p>I'm its lead developer. It has been the platform for seven published studies and demos, including 180 participants in our predictive-modelling studies, and won Best Demo at AAMAS 2023.</p>
       <p>Project Moongazer is the next phase of HARIS development, bringing the platform to the browser with richer tools for supervising a swarm.</p>
       <p class="actions">
-        <a class="btn btn-primary" href="{{ site.moongazer }}">Visit the HARIS site</a>
-        <a class="btn" href="{{ site.moongazer }}app/">Try the demo</a>
+        <a class="btn btn-primary" href="{{ site.moongazer }}">See examples of my work in HARIS</a>
+        <a class="btn btn-play" href="{{ site.moongazer }}app/"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9.5-5.5z"/></svg>Try controlling a swarm in HARIS</a>
       </p>
     </div>
     <figure class="feature-media">
-      <img src="{{ '/assets/img/haris/overview.webp' | relative_url }}" alt="The HARIS operator view: drones over a satellite map with a task panel" loading="lazy">
-      <figcaption>The HARIS operator view.</figcaption>
+      <div class="haris-video"><video src="{{ site.moongazer }}media/overview.mp4" poster="{{ site.moongazer }}media/overview.webp" width="1600" height="900" muted loop playsinline autoplay aria-label="HARIS operator view in four recorded runs: drone teams flying to missions, a delivery with live completion estimates, scan and triage, and scouting"></video></div>
+      <figcaption>Four recorded runs in HARIS Moongazer.</figcaption>
     </figure>
   </div>
 </section>
