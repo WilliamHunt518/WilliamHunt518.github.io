@@ -1,0 +1,17 @@
+{%- comment -%}
+  The "Play" and "Watch" buttons for a paper's HARIS demo. Pass demo= (an entry of _data/haris_demos.yml)
+  and url= (the watch page). Play buttons open the live HARIS (site.haris_play) with the study's scenario.
+{%- endcomment -%}
+{%- assign d = include.demo -%}
+{%- assign plays = d.play | size -%}
+<p class="demo-cta">
+  {%- for p in d.play %}
+  <a class="btn btn-primary btn-play" href="{{ site.haris_play }}{{ p.scenario }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9.5-5.5z"/></svg>{% if plays > 1 and p.label %}Play {{ p.label }}{% else %}Play it in HARIS{% endif %}</a>
+  {%- endfor %}
+  {%- if include.url and include.url != "" %}
+  <a class="btn" href="{{ include.url }}">{% if plays > 0 %}Watch the recordings{% else %}Watch it in HARIS{% endif %} →</a>
+  {%- endif %}
+</p>
+{%- if plays > 0 %}
+<p class="demo-note">Runs live in your browser. Two people can play at once; if it is busy, you will be offered the recording instead.</p>
+{%- endif %}

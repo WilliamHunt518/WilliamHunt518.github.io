@@ -4,30 +4,58 @@
 # The paper page then shows a button, and the paper's entry on the home page gets a "HARIS demo" link.
 # Leave `url` empty to hide them.
 #
-# kind: "recording" while the demo is a recorded walkthrough,
-#       "playable" once visitors can run the scenario themselves. This only changes the button's wording.
+# url:  the paper's page on the HARIS site (videos of the study). Shown as "Watch it in HARIS".
+# play: the study's scenario(s) in the live, playable HARIS (site.haris_play in _config.yml + the file name).
+#       Each entry shows a "Play" button. `label` is only needed when there is more than one, e.g. "with prediction".
+#       Remove `play` to go back to watch-only.
+# kind: "playable" when there is a `play` entry, "recording" otherwise.
 
 paper-swarm-size-workload:
   url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-swarm-size-workload/"
-  kind: recording
+  kind: playable
+  play:
+    - scenario: "Demos/SwarmSizeDemo.json"
 paper-user-study-predictive-modelling:
   url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-user-study-predictive-modelling/"
-  kind: recording
+  kind: playable
+  play:
+    - scenario: "PFM_SFV.json"
+      label: "with prediction"
+    - scenario: "PFM_SNV.json"
+      label: "without prediction"
 paper-predictive-formal-modelling-demo:
   url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-predictive-formal-modelling-demo/"
-  kind: recording
+  kind: playable
+  play:
+    - scenario: "PFM_SFV.json"
+      label: "with prediction"
+    - scenario: "PFM_SNV.json"
+      label: "without prediction"
 paper-visualisation-quality:
   url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-visualisation-quality/"
-  kind: recording
+  kind: playable
+  play:
+    - scenario: "ResolutionStudy_SimpleHigh.json"
 paper-aamas-demo:
   url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-aamas-demo/"
-  kind: recording
+  kind: playable
+  play:
+    - scenario: "ScoutingDemo.json"
 paper-adaptive-workload:
   url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-adaptive-workload/"
-  kind: recording
+  kind: playable
+  play:
+    - scenario: "Demos/AdaptiveWorkload.json"
 paper-digital-twin:
   url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-digital-twin/"
-  kind: recording
+  kind: playable
+  play:
+    - scenario: "Demos/DigitalTwin.json"
 paper-successful-swarms-roman:
   url: "https://williamhunt518.github.io/haris-moongazer/demos/paper-successful-swarms-roman/"
-  kind: recording
+  kind: playable
+  play:
+    - scenario: "PFM_SFV.json"
+      label: "with prediction"
+    - scenario: "PFM_SNV.json"
+      label: "without prediction"

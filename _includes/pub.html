@@ -10,7 +10,8 @@
     <p class="pub-links">
       {%- if post %}<a class="link-strong" href="{{ post.url | relative_url }}">Read the write-up</a>{% endif -%}
       {%- assign demo = site.data.haris_demos[pub.id] -%}
-      {%- if demo.url and demo.url != "" %}<a href="{{ demo.url }}">HARIS demo</a>{% endif -%}
+      {%- if demo.play %}<a href="{{ site.haris_play }}{{ demo.play[0].scenario }}">Play in HARIS</a>{% endif -%}
+      {%- if demo.url and demo.url != "" %}<a href="{{ demo.url }}">{% if demo.play %}HARIS recordings{% else %}HARIS demo{% endif %}</a>{% endif -%}
       {%- if pub.pdf and pub.pdf != "" %}<a href="{{ pub.pdf }}">PDF</a>{% endif -%}
       <a href="{% if pub.scholar and pub.scholar != '' %}{{ pub.scholar }}{% else %}https://scholar.google.com/scholar?q={{ pub.title | url_encode }}{% endif %}">Scholar</a>
       {%- if pub.citations > 0 %}<span class="muted">{{ pub.citations }} citations</span>{% endif -%}
