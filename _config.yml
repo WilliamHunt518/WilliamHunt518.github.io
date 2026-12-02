@@ -15,6 +15,8 @@ scholar: https://scholar.google.com/citations?user=5HQ0KaMAAAAJ
 moongazer: https://williamhunt518.github.io/haris-moongazer/
 # Where the HARIS study clips live (on the HARIS site). Used by {% include video.html clip="..." %}.
 haris_media: https://williamhunt518.github.io/haris-moongazer/demos/media/
+# The live, playable HARIS (hosted on Fly.io). A scenario file name from _data/haris_demos.yml is added to the end.
+haris_play: https://haris-moongazer.fly.dev/play?scenario=
 
 # Citation count shown in the hero. Leave empty to add up the counts in _data/publications.json.
 citations: ""

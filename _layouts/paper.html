@@ -9,7 +9,6 @@ layout: default
 {%- assign title = page.headline | default: pub.title | default: page.title -%}
 {%- assign demo = site.data.haris_demos[page.pub] -%}
 {%- assign demo_url = page.haris_demo | default: demo.url -%}
-{%- if demo.kind == "playable" %}{% assign demo_label = "Play it in HARIS" %}{% else %}{% assign demo_label = "Watch it in HARIS" %}{% endif -%}
 <article class="paper">
   <header class="paper-head wrap paper-col">
     <p class="eyebrow"><a href="{{ '/#publications' | relative_url }}">← All publications</a></p>
@@ -22,8 +21,8 @@ layout: default
     {%- endif %}
     {%- if pub %}
     <p class="pub-authors">{% include authors.html authors=pub.authors %}</p>
-    {%- if demo_url and demo_url != "" %}
-    <p class="demo-cta"><a class="btn btn-primary" href="{{ demo_url }}">{{ demo_label }} →</a></p>
+    {%- if demo.play or demo_url and demo_url != "" %}
+    {% include haris-play.html demo=demo url=demo_url %}
     {%- endif %}
     <p class="pub-links paper-links">
       {%- if pub.pdf and pub.pdf != "" %}<a class="link-strong" href="{{ pub.pdf }}">Read the paper (PDF)</a>{% endif -%}
@@ -87,11 +86,11 @@ layout: default
   {%- if pub %}
   <footer class="paper-foot wrap paper-col">
     {%- assign full = pub.pdf | default: pub.scholar %}
-    {%- if demo_url and demo_url != "" %}
+    {%- if demo.play or demo_url and demo_url != "" %}
     <section class="demo-card">
-      <h2>See it in HARIS</h2>
-      <p>{% if demo.kind == "playable" %}Run this study's scenario yourself in HARIS, our human-swarm simulator.{% else %}Watch this study's scenario running in HARIS, our human-swarm simulator.{% endif %}</p>
-      <p><a class="btn btn-primary" href="{{ demo_url }}">{{ demo_label }} →</a></p>
+      <h2>{% if demo.play %}Play it in HARIS{% else %}See it in HARIS{% endif %}</h2>
+      <p>{% if demo.play %}Take the operator's seat and run this study's scenario yourself in HARIS, our human-swarm simulator. No install or sign-up.{% else %}Watch this study's scenario running in HARIS, our human-swarm simulator.{% endif %}</p>
+      {% include haris-play.html demo=demo url=demo_url %}
     </section>
     {%- endif %}
     {%- if full and full != "" %}
