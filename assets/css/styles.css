@@ -65,7 +65,12 @@ p{margin:0}
 .ed-cols p:first-child::first-letter{float:left;font:400 76px/.8 var(--serif);margin:6px 10px 0 0;color:var(--accent)}
 .ed-cols h3{font:600 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;margin:4px 0 6px;break-after:avoid}
 .haris-video{position:relative;aspect-ratio:16/9;border:1px solid var(--rule);border-radius:4px;overflow:hidden;background:#fff}
+.haris-video{display:block;transition:border-color .15s}
+.haris-video:hover{border-color:var(--ink)}
 .haris-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.video-cta{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:var(--accent);color:#fff;font:500 14px/1 var(--sans);padding:9px 12px;border-radius:4px;opacity:0;transition:opacity .15s}
+.haris-video:hover .video-cta,.haris-video:focus-visible .video-cta{opacity:1}
+.btn-wide{display:flex;justify-content:center;gap:10px;width:100%;margin-top:48px;padding:20px 24px;font-size:clamp(17px,1.8vw,21px);text-align:center}
 .feature-media figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 .btn-play{gap:8px}
 .btn-play svg{width:13px;height:13px;fill:var(--accent)}
