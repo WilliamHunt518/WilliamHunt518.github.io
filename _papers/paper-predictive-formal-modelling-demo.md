@@ -11,10 +11,18 @@ video:
   caption: The delivery mission with the prediction on, at 4x speed. The operator adds drones as soon as the estimate shows the mission running late.
 ---
 
-This work investigated whether showing swarm operators a prediction of how their mission will end helps them decide how many drones to use.
+A swarm operator has to decide how many drones a mission needs, and without help they often find out too late that they got it wrong. This work investigated whether showing operators a prediction of when their mission will finish helps them make that call.
 
-We built a formal model of the swarm that runs alongside the mission in HARIS and estimates the time to finish, and tested it on 60 users. Each user ran a drone delivery mission twice, once with the prediction and once without, adding or removing drones within a fixed time and budget.
+## What we built
+
+We built a formal model of the swarm that runs alongside the mission in HARIS. From the live state of the drones, it estimates when every delivery will be done, and how that would change with one more or one fewer drone.
+
+We tested it on 60 users. Each ran a drone delivery mission twice, once with the prediction and once without: 40 parcels in six minutes on a £2,000 budget, adding or removing drones as they went.
+
+## Key results
+
+With the prediction, users finished faster (314 seconds on average, against 329) and completed more deliveries, while their workload and usability ratings did not change.
 
 {% include figure.html src="assets/papers/paper-predictive-formal-modelling-demo/tasks-completed.webp" src2="assets/papers/paper-predictive-formal-modelling-demo/drones-used.webp" caption="Deliveries completed (left) and drones deployed (right) over the mission, with and without the prediction." %}
 
-Our key findings were that while workload and usability did not change, performance went up: with the prediction, users finished faster and completed more deliveries. We also found that users without the prediction tended to start small and add drones near the end, suggesting they realised late that they were falling behind.
+Without the prediction, users tended to start small and add drones near the end, as if they realised late that they were falling behind.
