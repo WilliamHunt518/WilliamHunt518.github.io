@@ -8,10 +8,16 @@ video:
   caption: As the operator raises the workload slider, the map switches from individual drones to the heatmap view, and back again as it drops. Shown at 2x speed.
 ---
 
-This work investigated how a swarm interface could adapt to the operator's workload. There are many suggested ways to present information on a swarm interface, and it has been suggested that this should be adaptive or adaptable: operators should be able to adjust it based on their workload, or it could even adjust itself.
+A swarm interface can show every drone, or it can group them to keep things simple, and the right choice depends on how busy the operator is. Asking operators about their workload after the fact misses how it changes during the mission. This work investigated how an interface could adapt to the operator's workload as it happens.
 
-As a first step, we built a heatmap-based interface in HARIS that groups drones and tasks into areas, which the operator can adjust with a slider based on their subjective workload. We also made some early progress towards estimating workload directly from brain activity using functional near-infrared spectroscopy (fNIRS), testing it with a single user who controlled the swarm both drone by drone and with the heatmap.
+## What we built
+
+We built a heatmap view in HARIS that groups drones and tasks into areas, and a slider that lets the operator switch between it and individual drones depending on their workload. We also took a first step towards measuring workload directly from brain activity, using functional near-infrared spectroscopy (fNIRS). We tested this with a single user, who controlled the swarm both drone by drone and with the heatmap.
+
+## Key results
+
+Both ways of controlling the swarm showed increased activity in the left dorsolateral prefrontal cortex, an area linked to workload, working memory and decision-making.
 
 {% include figure.html src="assets/papers/paper-adaptive-workload/fnirs.webp" caption="Changes in blood oxygen across the prefrontal cortex while using the heatmap view. Darker blue marks larger changes." %}
 
-Our key finding was that both ways of controlling the swarm showed increased activity in the left dorsolateral prefrontal cortex, an area associated with workload, working memory and decision-making. With one user this can't be generalised, but it shows that fNIRS is a viable way to measure an operator's workload, and sets out the challenges, such as differences between individuals and noise outside the lab, for building an interface that adapts on its own.
+With one user this can't be generalised, but it shows that fNIRS can pick up an operator's workload. The main challenges for an interface that adapts on its own are differences between individuals and noise outside the lab.

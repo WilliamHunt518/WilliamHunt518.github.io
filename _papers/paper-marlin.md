@@ -8,8 +8,12 @@ links:
     url: https://github.com/SooratiLab/MARLIN
 ---
 
-This work investigated how to speed up the early stages of multi-agent reinforcement learning, when robots behave almost randomly. That wastes training time, and on real hardware it can be risky.
+Early in reinforcement learning training, robots behave almost at random. That wastes training time, and on real hardware it can be risky. This work investigated whether letting robots talk a plan through with each other in natural language could give them a better start.
 
-We built MARLIN, in which robots negotiate with each other through a large language model, and the plan they agree on guides their actions early in training. The system gradually hands over to the reinforcement learning policy as it improves. We tested it in several simulated scenarios and on two physical robots.
+## What we built
 
-Our key findings were that while final performance did not change much, performance early in training went up in most scenarios. Inter-agent negotiation through language models is a viable way to give robots a head start and improve the training of reinforcement learning.
+We built MARLIN, in which robots negotiate with each other through a large language model, and the plan they agree on guides their actions early in training. As the reinforcement learning policy improves, the system gradually hands control over to it. We tested it in several simulated scenarios and on two physical robots.
+
+## Key results
+
+Performance early in training went up in most scenarios, while final performance stayed about the same. Negotiation between robots through language models is a viable way to give them a head start in reinforcement learning.
