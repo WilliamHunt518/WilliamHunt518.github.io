@@ -8,9 +8,11 @@ video:
   caption: As the operator raises the workload slider, the map switches from individual drones to the heatmap view, and back again as it drops. Shown at 2x speed.
 ---
 
+## Problem
+
 A swarm interface can show every drone, or it can group them to keep things simple, and the right choice depends on how busy the operator is. Asking operators about their workload after the fact misses how it changes during the mission. This work investigated how an interface could adapt to the operator's workload as it happens.
 
-## What we built
+## Approach
 
 We built a heatmap view in HARIS that groups drones and tasks into areas, and a slider that lets the operator switch between it and individual drones depending on their workload. We also took a first step towards measuring workload directly from brain activity, using functional near-infrared spectroscopy (fNIRS). We tested this with a single user, who controlled the swarm both drone by drone and with the heatmap.
 

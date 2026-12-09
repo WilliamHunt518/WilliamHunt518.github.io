@@ -12,9 +12,11 @@ video:
   caption: The prediction in use, from our later study. The estimated finish time in the top right updates as the operator adds drones. Shown at 4x speed.
 ---
 
+## Problem
+
 An operator gets the most from a prediction while there is still time to act on it, so the prediction has to be quick. This work investigated whether formal verification can be fast enough to tell a swarm operator, during a mission, whether the swarm can still complete its tasks.
 
-## What we built
+## Model
 
 We modelled the swarm and its tasks probabilistically and checked the model at runtime. We compared exact model checking with statistical model checking, which samples many runs of the model to give an approximate answer.
 

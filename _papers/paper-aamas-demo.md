@@ -9,9 +9,11 @@ video:
   caption: Drones scout the area, targets appear as they are found, and the operator opens one and classifies it.
 ---
 
+## Problem
+
 Autonomous swarms of robots can bring robustness, scalability and adaptability to safety-critical tasks such as search and rescue, but their application is still very limited. This work investigated the performance gain offered by maintaining a "human-in-the-loop" over a fully autonomous swarm.
 
-## What we built
+## Platform
 
 We built the "Human And Robot Interactive Swarm" simulator (HARIS), which allows multi-user interaction with a robot swarm and facilitates user studies through simulation of robot swarms completing tasks, from package delivery to search and rescue, with varying levels of human control. Its design is based on our previous work, including a user study with 100 online participants, interviews with 6 experienced drone pilots, and a survey with 26 swarm experts.
 

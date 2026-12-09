@@ -9,9 +9,11 @@ video:
   caption: A 12-drone episode in HARIS. One drone disappears, then the operator says which colour vanished and rates their workload.
 ---
 
+## Problem
+
 Swarm size is often dynamic: robots may join or leave the mission due to failures or redeployment, causing abrupt workload fluctuations. This work investigated how the magnitude and direction of changes in swarm size influence operator workload. Drawing on the concept of workload history, we tested whether workload remains elevated following decreases in swarm size, whether small increases are more manageable than large jumps, and whether sufficiently large changes override these effects by inducing a cognitive reset.
 
-## What we built
+## Experiment
 
 We built a monitoring task in the HARIS simulator, in which a swarm of drones flocks across the map, one drone disappears partway through, and the user must report the vanished drone's colour. We tested it on 34 participants across two studies, one using small step changes in swarm size and one using larger jumps.
 
