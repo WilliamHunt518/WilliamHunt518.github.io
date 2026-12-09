@@ -52,14 +52,27 @@ p{margin:0}
 .btn-primary:hover{background:var(--accent);border-color:var(--accent);color:#fff}
 
 /* Hero (editorial) */
-.ed-hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;padding-top:64px;padding-bottom:56px}
-.kick{font:600 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.ed-hero h1{font:400 clamp(64px,10vw,124px)/.9 var(--serif);letter-spacing:-.03em;margin:20px 0 32px}
-.dek{font:italic 400 clamp(24px,2.6vw,32px)/1.3 var(--serif);color:var(--ink-2);max-width:20em}
+.hero-band{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--ink);background:var(--paper)}
+.hero-bg{position:absolute;inset:0;z-index:-1}
+.hero-bg video{position:absolute;top:0;height:100%;object-fit:cover}
+.hero-l{left:0;width:42%;object-position:40% 30%;-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 68%,transparent 100%);mask-image:linear-gradient(90deg,#000 0%,#000 68%,transparent 100%)}
+.hero-r{left:28%;width:72%;object-position:50% 42%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 22%);mask-image:linear-gradient(90deg,transparent 0%,#000 22%)}
+/* A paper-coloured wash keeps the text readable: strong under the text, light over the swarm. */
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(250,248,244,.78) 0%,rgba(250,248,244,.76) 36%,rgba(250,248,244,.35) 52%,rgba(250,248,244,.12) 66%,rgba(250,248,244,.1) 100%)}
+.ed-hero{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);align-items:end;gap:56px;padding-top:64px;padding-bottom:56px}
+.kick{font:600 15px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.ed-hero h1{font:400 clamp(60px,8.4vw,108px)/.9 var(--serif);letter-spacing:-.03em;margin:16px 0 26px}
+.dek{font:italic 400 clamp(22px,2.3vw,28px)/1.3 var(--serif);color:var(--ink-2);max-width:19em}
+.proof{list-style:none;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;margin:30px 0 0;padding:16px 0 0;border-top:1px solid var(--ink);max-width:560px}
+.proof li{padding:0 26px;border-left:1px solid rgba(29,28,26,.25)}
+.proof li:first-child{padding-left:0;border-left:0}
+.proof b{display:block;font:500 19px/1.2 var(--serif);color:var(--ink)}
+.proof span{display:block;font:13px/1.4 var(--sans);color:var(--ink-2);margin-top:2px}
 .ed-hero .text{display:flex;flex-direction:column;justify-content:center}
-.ed-hero figure img{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:50% 85%}
-.ed-hero figcaption{font-size:13px;line-height:1.5;color:var(--muted);margin-top:8px}
-.ed-cols{border-top:1px solid var(--ink)}
+.ed-hero figure{max-width:345px;justify-self:end;margin:0}
+.ed-hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 85%;border:6px solid var(--paper)}
+.ed-hero figcaption{font-size:13px;line-height:1.5;color:var(--muted);background:var(--paper);padding:6px 8px 8px}
+.ed-cols{border-top:0}
 .ed-cols .wrap{column-count:3;column-gap:40px;column-rule:1px solid var(--rule);padding-top:44px;padding-bottom:48px}
 .ed-cols p{font:17px/1.6 var(--serif);margin-bottom:14px;text-align:justify;hyphens:auto}
 .ed-cols p:first-child::first-letter{float:left;font:400 76px/.8 var(--serif);margin:6px 10px 0 0;color:var(--accent)}
@@ -74,7 +87,7 @@ p{margin:0}
 .feature-media figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 .btn-play{gap:8px}
 .btn-play svg{width:13px;height:13px;fill:var(--accent)}
-@media (max-width:860px){.ed-hero{grid-template-columns:1fr;gap:36px;padding-top:40px}.ed-hero figure{max-width:420px}.ed-cols .wrap{column-count:1}}
+@media (max-width:860px){.ed-hero{grid-template-columns:1fr;gap:32px;padding-top:40px;padding-bottom:40px}.ed-hero figure{max-width:260px;justify-self:start}.ed-cols .wrap{column-count:1}.hero-r{display:none}.hero-l{width:100%;-webkit-mask-image:none;mask-image:none}.hero-bg::after{background:rgba(250,248,244,.87)}.proof{grid-template-columns:auto auto;row-gap:14px}.proof li:nth-child(3){padding-left:0;border-left:0}}
 
 /* Sections */
 .section{padding:80px 0;border-top:1px solid var(--ink)}

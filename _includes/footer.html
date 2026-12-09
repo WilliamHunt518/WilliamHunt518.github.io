@@ -6,6 +6,9 @@
       <a href="{{ site.scholar }}">Google Scholar</a>
       <a href="{{ site.github }}">GitHub</a>
       <a href="{{ site.linkedin }}">LinkedIn</a>
+      {%- if site.cv and site.cv != "" %}
+      <a href="{{ site.cv | relative_url }}">CV</a>
+      {%- endif %}
     </span>
   </div>
 </footer>

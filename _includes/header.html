@@ -2,6 +2,6 @@
   <div class="wrap mast-inner">
     <a class="mast-name" href="{{ '/' | relative_url }}">William Hunt</a>
     <span class="mast-topics">Human–swarm teaming · Multi-agent AI · Language and robots</span>
-    <nav aria-label="Sections"><a href="{{ '/#research' | relative_url }}">Research</a><a href="{{ '/#haris' | relative_url }}">HARIS</a><a href="{{ '/#publications' | relative_url }}">Publications</a><a href="{{ '/#experience' | relative_url }}">Experience</a><a href="{{ '/#contact' | relative_url }}">Contact</a></nav>
+    <nav aria-label="Sections"><a href="{{ '/#research' | relative_url }}">Research</a><a href="{{ '/#haris' | relative_url }}">HARIS</a><a href="{{ '/#publications' | relative_url }}">Publications</a><a href="{{ '/#experience' | relative_url }}">Experience</a><a href="{{ '/#contact' | relative_url }}">Contact</a>{% if site.cv and site.cv != "" %}<a href="{{ site.cv | relative_url }}">CV</a>{% endif %}</nav>
   </div>
 </header>
