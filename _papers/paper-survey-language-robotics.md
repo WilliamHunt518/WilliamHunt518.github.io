@@ -9,9 +9,11 @@ links:
     url: https://sooratilab.com/publications/2024/A-Survey-of-Language-BasedCommunication-in-Robotics.php
 ---
 
+## Problem
+
 Language Models are increasingly being applied to robotic systems, and the use of language opens up multiple forms of information exchange between members of a human-robot team. None of the previous surveys explore the entire context of a mixed team of humans and robots. This survey motivates the use of language models in robotics.
 
-## How we organised it
+## Scope
 
 We delineate works based on the part of the overall control flow in which language is incorporated. Language can be used by a human to task a robot, by a robot to inform a human, between robots as a human-like communication medium, and internally for a robot's planning and control.
 

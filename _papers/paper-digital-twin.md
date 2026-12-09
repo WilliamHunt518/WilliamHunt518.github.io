@@ -8,9 +8,11 @@ video:
   caption: The operator's view of the disaster-response mission, toggling the explored-area, hazard, uncertainty and range overlays. The simulation runs at 4x.
 ---
 
+## Problem
+
 People under stress and uncertainty tend not to trust autonomous systems, and a system nobody trusts doesn't get used properly. This work investigated what it takes for people to trust a human-swarm system, and how to build a platform for studying it.
 
-## What we built
+## Method
 
 We interviewed six experienced drone operators about what builds and repairs their trust, and asked 26 swarm experts what a swarm should be able to explain. With eleven experts from defence and maritime organisations, we then co-created a realistic hurricane response. An operator runs the swarm, an analyst triages casualties, and autonomous ground vehicles carry out rescues. We built it in HARIS (then called HutSim) as a digital twin.
 

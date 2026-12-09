@@ -8,13 +8,17 @@ video:
   caption: The delivery mission with the prediction on, at 4x speed. The operator adds drones as soon as the estimate shows the mission running late.
 ---
 
+## Problem
+
 A swarm operator only has so many drones. In a disaster they have to decide how many to commit to a job, and they usually find out they got it wrong when it is too late to fix. This work investigated whether a live prediction of how the mission will turn out helps operators make that call earlier, and whether they trust it or find it adds to their workload.
 
-## What we built
+## Model
 
 We built a model based on predictive formal modelling that runs alongside the mission in HARIS. From the live state of the swarm, it estimates when all the deliveries will be done, and how that would change if the operator added or removed a drone.
 
 {% include figure.html src="assets/papers/paper-user-study-predictive-modelling/interface-no-pfm.webp" src2="assets/papers/paper-user-study-predictive-modelling/interface-pfm.webp" caption="Without the prediction (left) and with it (right): an estimated completion time in the top right, and the time and cost of each change on the add and remove buttons." %}
+
+## Experiment
 
 We tested it on 180 users across three experiments. Each user ran a drone delivery mission, 40 parcels in six minutes on a £2,000 budget, adding or removing drones as they went. They ran it twice: with and without the prediction, or against a random prediction that looked the same but ignored what they did.
 

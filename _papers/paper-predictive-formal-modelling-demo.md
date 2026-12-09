@@ -11,11 +11,15 @@ video:
   caption: The delivery mission with the prediction on, at 4x speed. The operator adds drones as soon as the estimate shows the mission running late.
 ---
 
+## Problem
+
 A swarm operator has to decide how many drones a mission needs, and without help they often find out too late that they got it wrong. This work investigated whether showing operators a prediction of when their mission will finish helps them make that call.
 
-## What we built
+## Model
 
 We built a formal model of the swarm that runs alongside the mission in HARIS. From the live state of the drones, it estimates when every delivery will be done, and how that would change with one more or one fewer drone.
+
+## Experiment
 
 We tested it on 60 users. Each ran a drone delivery mission twice, once with the prediction and once without: 40 parcels in six minutes on a £2,000 budget, adding or removing drones as they went.
 

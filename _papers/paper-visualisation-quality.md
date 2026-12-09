@@ -8,9 +8,11 @@ video:
   caption: The operator draws search areas, lets HARIS allocate drones, then reviews scans and classifies each target. The simulation runs at 4x.
 ---
 
+## Problem
+
 Drones in a search and rescue mission often send back small, low-quality images, because bandwidth is limited. The operator then has to decide from a blurry picture whether someone needs help. This work investigated whether giving operators better images changes how accurate they are, how much they trust the swarm, and their workload, and whether a busier mission changes any of that.
 
-## What we built
+## Experiment
 
 We added the option to request a high-quality image to a search and rescue task in HARIS. Operators draw areas for the drones to search, then review a low-resolution scan of each potential casualty and decide whether it is a person. With the new option, they can send a drone back to take a sharper picture, at the cost of waiting for it.
 
