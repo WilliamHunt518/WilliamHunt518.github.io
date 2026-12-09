@@ -7,16 +7,27 @@ layout: default
 {%- assign total_cites = 0 -%}{%- for p in pubs -%}{%- assign total_cites = total_cites | plus: p.citations -%}{%- endfor -%}
 {%- assign cats = "" | split: "" -%}{%- for p in pubs -%}{%- assign cats = cats | concat: p.categories -%}{%- endfor -%}{%- assign cats = cats | uniq | sort -%}
 
-<section class="ed-hero wrap">
-  <div class="text">
-    <p class="kick">Expert in human control of robot swarms</p>
-    <h1>William<br>Hunt</h1>
-    <p class="dek">I build systems for operators to understand, trust and manage AI agents and robots.</p>
+<section class="hero-band">
+  <div class="hero-bg" aria-hidden="true">
+    <video class="hero-l" src="{{ '/assets/video/hero-packages.mp4' | relative_url }}" poster="{{ '/assets/video/hero-packages.jpg' | relative_url }}" muted loop playsinline autoplay preload="metadata" tabindex="-1"></video>
+    <video class="hero-r" src="{{ '/assets/video/hero-swarm.mp4' | relative_url }}" poster="{{ '/assets/video/hero-swarm.jpg' | relative_url }}" muted loop playsinline autoplay preload="metadata" tabindex="-1"></video>
   </div>
-  <figure>
-    <img src="{{ '/assets/img/portrait.jpg' | relative_url }}" alt="William Hunt" width="1000" height="1500">
-    <figcaption>Senior Research Assistant, Responsible AI UK. PhD candidate, University of Southampton.</figcaption>
-  </figure>
+  <div class="ed-hero wrap">
+    <div class="text">
+      <p class="kick">Expert in human control of robot swarms</p>
+      <h1>William<br>Hunt</h1>
+      <p class="dek">I build systems for operators to understand, trust, and manage AI and robots.</p>
+      <ul class="proof">
+        <li><b>Lead developer</b><span>HARIS swarm simulator</span></li>
+        <li><b>Best Demo</b><span>AAMAS 2023</span></li>
+        <li><b>{{ site.citations | default: total_cites }} citations</b><span>12 papers since 2023</span></li>
+      </ul>
+    </div>
+    <figure>
+      <img src="{{ '/assets/img/portrait.jpg' | relative_url }}" alt="William Hunt" width="1000" height="1500">
+      <figcaption>Senior Research Assistant, Responsible AI UK. PhD candidate, University of Southampton.</figcaption>
+    </figure>
+  </div>
 </section>
 
 <section id="research" class="ed-cols">
@@ -140,6 +151,9 @@ layout: default
         <li><a href="{{ site.scholar }}">Google Scholar</a></li>
         <li><a href="{{ site.github }}">GitHub</a></li>
         <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
+        {%- if site.cv != "" and site.cv %}
+        <li><a href="{{ site.cv | relative_url }}">CV (PDF)</a></li>
+        {%- endif %}
       </ul>
     </div>
   </div>

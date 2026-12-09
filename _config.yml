@@ -20,11 +20,11 @@ haris_media: https://williamhunt518.github.io/haris-moongazer/demos/media/
 haris_play: https://haris-moongazer.fly.dev/play?look=classic&scenario=
 
 # Citation count shown in the hero. Leave empty to add up the counts in _data/publications.json.
-citations: ""
+citations: "139"   # Google Scholar, 9 Dec 2026
 
 # Optional files. Drop them into assets/ and fill these in, and they appear on the site.
 headshot: assets/img/headshot.jpg
-cv: ""                # e.g. assets/William_Hunt_CV.pdf
+cv: assets/WilliamHunt-CV-RAi.pdf   # public version: no phone number or referees' details
 
 # One write-up page per paper lives in _papers/ (see README.md)
 collections:

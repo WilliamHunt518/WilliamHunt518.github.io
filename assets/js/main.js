@@ -75,3 +75,8 @@ document.querySelectorAll(".lite-video").forEach((box) => {
     box.classList.remove("lite-video");
   }, { once: true });
 });
+
+// Background clips on the home page: keep them still for visitors who ask for reduced motion.
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelectorAll(".hero-bg video").forEach((v) => { v.removeAttribute("autoplay"); v.pause(); });
+}
