@@ -56,11 +56,11 @@ p{margin:0}
 .hero-band{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--ink);background:var(--paper)}
 .hero-bg{position:absolute;inset:0;z-index:-1}
 .hero-bg video{position:absolute;top:0;height:100%;object-fit:cover}
-.hero-l{left:0;width:38%;object-position:40% 30%;-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 70%,transparent 100%);mask-image:linear-gradient(90deg,#000 0%,#000 70%,transparent 100%)}
+.hero-l{left:0;width:38%;object-position:50% 30%;-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 70%,transparent 100%);mask-image:linear-gradient(90deg,#000 0%,#000 70%,transparent 100%)}
 .hero-m{left:30%;width:36%;object-position:50% 20%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 24%,#000 76%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0%,#000 24%,#000 76%,transparent 100%)}
 .hero-r{left:58%;width:42%;object-position:40% 42%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 20%);mask-image:linear-gradient(90deg,transparent 0%,#000 20%)}
 /* A paper-coloured wash keeps the text readable: strong under the text, light over the swarm. */
-.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.78) 0%,rgba(255,255,255,.76) 36%,rgba(255,255,255,.35) 52%,rgba(255,255,255,.12) 66%,rgba(255,255,255,.1) 100%)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.62) 0%,rgba(255,255,255,.6) 36%,rgba(255,255,255,.32) 52%,rgba(255,255,255,.12) 66%,rgba(255,255,255,.1) 100%)}
 .ed-hero{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);align-items:end;gap:56px;padding-top:64px;padding-bottom:56px}
 .kick{font:600 17px/1.3 var(--sans);color:var(--accent)}
 .ed-hero h1{font:700 clamp(52px,7vw,88px)/.95 var(--serif);letter-spacing:-.02em;margin:16px 0 26px}
@@ -145,10 +145,6 @@ figure{margin:0}
 .timeline h3{font-size:22px;margin-bottom:6px}
 .timeline p{color:var(--ink-2)}
 @media (max-width:700px){.timeline li{grid-template-columns:1fr;gap:6px}}
-.skills{margin-top:48px}
-.skills h3{font-size:20px;margin-bottom:14px}
-.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.tags li{font-size:14px;padding:5px 12px;border:1px solid var(--rule);border-radius:2px;background:var(--paper);color:var(--ink-2)}
 
 /* Contact */
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
