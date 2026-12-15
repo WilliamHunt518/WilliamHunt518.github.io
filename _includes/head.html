@@ -1,4 +1,7 @@
 <meta charset="utf-8">
+{%- if page.noindex %}
+<meta name="robots" content="noindex, nofollow">
+{%- endif %}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- if page.pub %}
 {%- assign page_pub = site.data.publications | where: "id", page.pub | first %}
