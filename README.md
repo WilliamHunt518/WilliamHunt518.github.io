@@ -35,7 +35,7 @@ Every paper has a page at `/papers/<paper-id>/`, written in `_papers/<paper-id>.
 
 ## The old HARIS Moongazer address
 
-The HARIS Moongazer site used to be at `/haris-moongazer/` here and is now at <https://harismoongazer.co.uk/>. The `haris-moongazer/` folder holds one small page for each page of the old site, which passes the visitor on to the same page at the new address, and `404.html` does the same for anything else asked for under that folder. Leave both in place so that old links and QR codes keep working.
+The HARIS Moongazer site used to be at `/haris-moongazer/` here and is now at <https://williamhunt518.github.io/harismoongazer-site/>. The `haris-moongazer/` folder holds one small page for each page of the old site, which passes the visitor on to the same page at the new address, and `404.html` does the same for anything else asked for under that folder. Leave both in place so that old links and QR codes keep working.
 
 ## Add a headshot or CV
 
