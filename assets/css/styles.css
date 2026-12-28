@@ -88,7 +88,26 @@ p{margin:0}
 .feature-media figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 .btn-play{gap:8px}
 .btn-play svg{width:13px;height:13px;fill:var(--accent)}
-@media (max-width:860px){.ed-hero{grid-template-columns:1fr;gap:32px;padding-top:40px;padding-bottom:40px}.ed-hero figure{max-width:260px;justify-self:start}.ed-cols .wrap{column-count:1}.hero-bg{position:relative;inset:auto;z-index:0;aspect-ratio:12/5;border-bottom:1px solid var(--rule)}.hero-bg::after{display:none}.proof{grid-template-columns:auto auto;row-gap:14px}.proof li:nth-child(3){padding-left:0;border-left:0}}
+@media (max-width:860px){.ed-cols .wrap{column-count:1}}
+/* Narrow windows and phones keep the desktop order: the recordings stay behind the text, and the photo stays beside the name */
+@media (max-width:860px){
+  .ed-hero{grid-template-columns:minmax(0,1fr) minmax(150px,30%);gap:32px;padding-top:44px;padding-bottom:44px}
+  .proof{grid-template-columns:auto auto;row-gap:14px}
+  .proof li:nth-child(3){padding-left:0;border-left:0}
+  .hero-bg::after{background:rgba(255,255,255,.72)}
+}
+@media (max-width:600px){
+  .ed-hero{grid-template-columns:minmax(0,1fr) 38%;gap:0 18px;align-items:start;padding-top:28px;padding-bottom:32px}
+  .ed-hero .text,.ed-hero figure{display:contents}
+  .kick,.dek,.proof,.ed-hero figcaption{grid-column:1/-1}
+  .kick{font-size:15px;margin-bottom:16px}
+  .ed-hero h1{font-size:clamp(44px,14vw,68px);margin:0;align-self:end}
+  .ed-hero figure img{grid-row:2;grid-column:2;border-width:4px}
+  .dek{margin-top:20px}
+  .proof{margin-top:22px}
+  .ed-hero figcaption{margin-top:20px;justify-self:start}
+  .hero-bg::after{background:rgba(255,255,255,.8)}
+}
 
 /* Sections */
 .section{padding:80px 0;border-top:1px solid var(--ink)}
