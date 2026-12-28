@@ -33,6 +33,10 @@ Every paper has a page at `/papers/<paper-id>/`, written in `_papers/<paper-id>.
 
 **Keep big files off GitHub.** GitHub Pages limits each file to 100 MB and the whole site to about 1 GB. Put videos on YouTube (Unlisted is fine) or Vimeo and embed them by ID. Images, graphs and narration audio are small and can live in the repo. A short silent loop under about 10 MB can go in `assets/video/` with `{% include video.html src="..." %}`.
 
+## The old HARIS Moongazer address
+
+The HARIS Moongazer site used to be at `/haris-moongazer/` here and is now at <https://williamhunt518.github.io/harismoongazer-site/>. The `haris-moongazer/` folder holds one small page for each page of the old site, which passes the visitor on to the same page at the new address, and `404.html` does the same for anything else asked for under that folder. Leave both in place so that old links and QR codes keep working.
+
 ## Add a headshot or CV
 
 Put the file in `assets/` and set `headshot:` or `cv:` in `_config.yml`. The hero shows the photo, and a "CV (PDF)" button appears.
