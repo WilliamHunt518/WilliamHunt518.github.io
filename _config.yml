@@ -12,9 +12,9 @@ email: W.Hunt@soton.ac.uk
 github: https://github.com/WilliamHunt518
 linkedin: https://www.linkedin.com/in/william-hunt-905a51151/
 scholar: https://scholar.google.com/citations?user=5HQ0KaMAAAAJ
-moongazer: https://williamhunt518.github.io/harismoongazer-site/
+moongazer: https://williamhunt518.github.io/harismoongazer/
 # Where the HARIS study clips live (on the HARIS site). Used by {% include video.html clip="..." %}.
-haris_media: https://williamhunt518.github.io/harismoongazer-site/demos/media/
+haris_media: https://williamhunt518.github.io/harismoongazer/demos/media/
 # The live, playable HARIS (hosted on Fly.io). A scenario file name from _data/haris_demos.yml is added to the end.
 # look=classic opens each study in the interface it ran on, not the Moongazer restyle.
 haris_play: https://haris-moongazer.fly.dev/play?look=classic&scenario=
