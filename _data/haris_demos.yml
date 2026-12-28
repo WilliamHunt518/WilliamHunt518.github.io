@@ -11,12 +11,12 @@
 # kind: "playable" when there is a `play` entry, "recording" otherwise.
 
 paper-swarm-size-workload:
-  url: "https://williamhunt518.github.io/harismoongazer-site/demos/paper-swarm-size-workload/"
+  url: "https://harismoongazer.uk/demos/paper-swarm-size-workload/"
   kind: playable
   play:
     - scenario: "Demos/SwarmSizeDemo.json"
 paper-user-study-predictive-modelling:
-  url: "https://williamhunt518.github.io/harismoongazer-site/demos/paper-user-study-predictive-modelling/"
+  url: "https://harismoongazer.uk/demos/paper-user-study-predictive-modelling/"
   kind: playable
   play:
     - scenario: "PFM_SFV.json"
@@ -24,7 +24,7 @@ paper-user-study-predictive-modelling:
     - scenario: "PFM_SNV.json"
       label: "without prediction"
 paper-predictive-formal-modelling-demo:
-  url: "https://williamhunt518.github.io/harismoongazer-site/demos/paper-predictive-formal-modelling-demo/"
+  url: "https://harismoongazer.uk/demos/paper-predictive-formal-modelling-demo/"
   kind: playable
   play:
     - scenario: "PFM_SFV.json"
@@ -32,27 +32,27 @@ paper-predictive-formal-modelling-demo:
     - scenario: "PFM_SNV.json"
       label: "without prediction"
 paper-visualisation-quality:
-  url: "https://williamhunt518.github.io/harismoongazer-site/demos/paper-visualisation-quality/"
+  url: "https://harismoongazer.uk/demos/paper-visualisation-quality/"
   kind: playable
   play:
     - scenario: "ResolutionStudy_SimpleHigh.json"
 paper-aamas-demo:
-  url: "https://williamhunt518.github.io/harismoongazer-site/demos/paper-aamas-demo/"
+  url: "https://harismoongazer.uk/demos/paper-aamas-demo/"
   kind: playable
   play:
     - scenario: "ScoutingDemo.json"
 paper-adaptive-workload:
-  url: "https://williamhunt518.github.io/harismoongazer-site/demos/paper-adaptive-workload/"
+  url: "https://harismoongazer.uk/demos/paper-adaptive-workload/"
   kind: playable
   play:
     - scenario: "Demos/AdaptiveWorkload.json"
 paper-digital-twin:
-  url: "https://williamhunt518.github.io/harismoongazer-site/demos/paper-digital-twin/"
+  url: "https://harismoongazer.uk/demos/paper-digital-twin/"
   kind: playable
   play:
     - scenario: "Demos/DigitalTwin.json"
 paper-successful-swarms-roman:
-  url: "https://williamhunt518.github.io/harismoongazer-site/demos/paper-successful-swarms-roman/"
+  url: "https://harismoongazer.uk/demos/paper-successful-swarms-roman/"
   kind: playable
   play:
     - scenario: "PFM_SFV.json"
