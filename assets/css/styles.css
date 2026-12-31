@@ -107,7 +107,11 @@ p{margin:0}
 .feature-media img{border:1px solid var(--rule);border-radius:4px;background:#fff}
 .feature-media figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 figure{margin:0}
-@media (max-width:860px){.feature{grid-template-columns:1fr;gap:32px}}
+.feature-flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.feature-flip .btn{margin-top:8px;gap:8px}
+.feature-flip h2{font-size:clamp(30px,3.4vw,40px)}
+.interest{margin:0 0 18px;padding-left:1.2em;color:var(--ink-2)}.interest li+li{margin-top:6px}
+@media (max-width:860px){.feature,.feature-flip{grid-template-columns:1fr;gap:32px}}
 
 /* Publications */
 .pub-controls{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-bottom:12px}
